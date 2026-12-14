@@ -2,6 +2,25 @@
 
 ## Laboratório de qualidade — referência limpa e geração V04
 
+### Estéreo e avaliação auditiva de whole.wav (14/12/2026)
+
+O fundador aprovou a qualidade estéreo de whole.wav: instrumental claro, bateria no final, som presente nos dois ouvidos, sem voz audível. O pedido incluía Caio e Luna, mas a realização vocal falhou na audição relatada. Aprovação somente da qualidade sonora, não da música completa. Na comparação direta, rejeitou studio42.wav por apresentar abafamento desde o início. Ambos compartilham exatamente os mesmos 1.117 tokens musicais; a diferença de renderização (whole-song versus streaming) é uma pista experimental forte, sem ainda identificar qual componente do renderizador causa o problema.
+
+Todos os WAVs examinados têm dois canais. Na medição de início em janelas de 10 ms acima de -50 dBFS RMS, os dois canais começam juntos na referência, V03 e whole. A diferença principal medida é a largura estéreo, não a ausência de um canal. Mid=(L+R)/2; Side=(L-R)/2.
+
+| Arquivo | Correlação L/R primeiros 2 s | Side/Mid primeiros 2 s (dB) | Side/Mid primeiros 15 s (dB) |
+|---|---:|---:|---:|
+| .wav (referência) | 0,539 | -5,15 | -5,89 |
+| V02 | 0,903 | -12,61 | -12,09 |
+| V03 Luna | 0,840 | -10,33 | -13,02 |
+| studio42.wav | 0,824 | -10,16 | -10,19 |
+| whole.wav | 0,672 | -7,07 | -6,91 |
+| gold45.wav | 1,000 (arredondado) | -37,84 | -7,74 |
+
+Nos primeiros 15 s a diferença RMS L/R é de apenas 0,11 dB na referência, 0,23 dB na V03 e 0,06 dB em whole. A referência e whole têm maior energia lateral relativa. Largura estéreo não é, isoladamente, prova de qualidade.
+
+Teste controlado de largura estéreo em `L:/BrazilHeroes/Benchmarks/V04-Stereo-AB/`: cinco WAVs de 15 s, 48 kHz/24 bits, todos medidos a -18 LUFS, sem EQ. Script [tools/stereo_probe.py](../tools/stereo_probe.py) e manifesto JSON local. 00 referência limpa; 01 whole original; 02 whole com Side reduzido pela metade (-6 dB); 03 Luna original; 04 Luna com Side dobrado (+6 dB). Mid preservado antes do ajuste de loudness. Picos verdadeiros respectivos -2,0, -4,5, -4,4, -2,2 e -3,0 dBTP. Comparar 01/02 e 03/04 para isolar a largura estéreo; não considerar o alargamento artificial uma solução aprovada. Próximo objetivo: reproduzir a clareza de whole com vocais efetivos de Caio e Luna.
+
 **Decisão artística do fundador:** os quatro WAVs A/B/C/D da investigação V03 foram ouvidos rapidamente e todos continuam abafados. O primeiro áudio `L:/BrazilHeroes/Benchmarks/.wav` é a referência de clareza, volume percebido e definição dos instrumentos. Não tratar EQ, redução de bits ou aumento de volume como solução homologada.
 
 ### Diagnóstico
