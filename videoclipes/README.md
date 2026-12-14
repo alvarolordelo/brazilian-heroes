@@ -74,3 +74,7 @@ O pacote `BRH-primeira-prancha-aprovada.zip` contém o PNG original e cinco reco
 Conceito aprovado pelo fundador: cada avatar anime se transforma em uma pessoa fotorrealista mantendo sua identidade, e os cinco aparecem lado a lado no encerramento. Usar H3 Image e FreeVideo/MiniMax H3 locais, imagens inicial/final e trilha BRH-001 V04 Studio123. Prova de conceito inicial com Caio. Sequência proposta: Caio, Dante, Ícaro, Theo, Luna (5 s cada), grupo (7 s), logo (3 s). Não substituir referências canônicas. Descarregar ACE Music antes da etapa visual. A representação humana é ficcional, gerada por IA; não apresentar como registro documental de pessoas reais.
 
 **A Força pra Mudar** — em planejamento. Usar a prancha V01 aprovada e os recortes individuais como referências nas cenas, para evitar mudanças de rosto, figurino e instrumentos.
+
+#### Estado da prova de conceito — Caio
+
+14/12/2026: primeiro retrato fotorrealista gerado exclusivamente no FreeVideo local com MiniMax H3 Image Pruned INT8 ConvRot, usando o avatar original como referência. Seed 42, seis passos, resolução solicitada 1024 × 1024; saída real 2048 × 2048. Tempo 177,13 s; pico alocado na difusão 12,22 GiB. A primeira tentativa falhou por configuração da raiz do FreeVideo; a segunda concluiu após ajuste de `FREEVIDEO_HOME`, sem reinstalar modelos. A imagem, o comparativo, o prompt e os recibos permanecem locais até aprovação. A transição e os demais integrantes ainda não foram gerados.
