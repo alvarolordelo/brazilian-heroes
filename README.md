@@ -30,12 +30,22 @@ Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diret
 
 | Ouça | Duração | Status |
 | :--- | :---: | :--- |
-| ▶ [A Força pra Mudar — Demo V01](https://github.com/alvarolordelo/brazilian-heroes/raw/refs/heads/main/audio/BRH-001-ACE-v01.mp3) · [Arquivo](audio/BRH-001-ACE-v01.mp3) | 2:59 | Demo; aguardando refinamento |
-| ▶ [A Força pra Mudar — Demo V02](https://github.com/alvarolordelo/brazilian-heroes/raw/refs/heads/main/audio/BRH-001-ACE-v02.mp3) · [Arquivo](audio/BRH-001-ACE-v02.mp3) | 2:59 | Recepção muito positiva; sensação de show ao vivo |
+| ▶ [A Força pra Mudar — Demo V01](#player-demo-v01) · [Arquivo](audio/BRH-001-ACE-v01.mp3) | 2:59 | Demo; aguardando refinamento |
+| ▶ [A Força pra Mudar — Demo V02](#player-demo-v02) · [Arquivo](audio/BRH-001-ACE-v02.mp3) | 2:59 | Recepção muito positiva; sensação de show ao vivo |
 
 > **Audição V02:** o fundador destacou a sensação de uma apresentação ao vivo e a emoção da interpretação. Essa energia de palco passa a ser uma referência artística da BRH. A versão ainda é uma demo, não uma gravação de show real nem um master definitivo.
 
-Os botões ▶ abrem os MP3 diretamente pelo GitHub (pode haver download em vez de reprodução, conforme o navegador). O [player HTML](index.html) está preparado para execução local e futura publicação em GitHub Pages; ainda não há site publicado. As demos são privadas e não constituem lançamentos oficiais.
+Os botões ▶ levam aos players de audição abaixo, sem necessidade de baixar o MP3. Os arquivos originais continuam disponíveis nos links **Arquivo**. O GitHub pode iniciar o player silenciado; nesse caso, ative o som no controle de volume. As demos continuam privadas e não constituem lançamentos oficiais.
+
+#### Player Demo V01
+
+https://github.com/user-attachments/assets/93d91428-337f-4c86-b82d-1314642490a5
+
+#### Player Demo V02
+
+https://github.com/user-attachments/assets/ce207915-ff95-483f-aca0-c5b5df421b92
+
+Os players utilizam cópias MP4 com visualização da forma de onda e áudio AAC, sem alterar os MP3 originais. Caso a prévia não seja exibida no README, abra os [players de audição na issue privada #1](https://github.com/alvarolordelo/brazilian-heroes/issues/1). O [player HTML](index.html) continua disponível para execução local e futura publicação de faixas aprovadas.
 
 <img src="assets/brh-001-waveform.png" alt="Forma de onda real da demo V01" width="100%" />
 
@@ -85,7 +95,7 @@ Os botões ▶ abrem os MP3 diretamente pelo GitHub (pode haver download em vez 
 
 | Faixa | Música | Situação |
 | :---: | :--- | :--- |
-| — | **A Força pra Mudar** · [▶ Ouvir demo V02](https://github.com/alvarolordelo/brazilian-heroes/raw/refs/heads/main/audio/BRH-001-ACE-v02.mp3) | Candidata ao álbum; single em desenvolvimento |
+| — | **A Força pra Mudar** · [▶ Ouvir demo V02](#player-demo-v02) | Candidata ao álbum; single em desenvolvimento |
 | — | Demais faixas | A definir |
 
 A ordem definitiva, a quantidade de faixas, a capa final e a data exata de lançamento serão definidas durante a produção. A arte acima é uma proposta visual provisória. Não há lançamento público confirmado.
