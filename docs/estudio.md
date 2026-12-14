@@ -1,5 +1,42 @@
 # BRH — Estúdio e produção interna
 
+## Laboratório de qualidade — referência limpa e geração V04
+
+**Decisão artística do fundador:** os quatro WAVs A/B/C/D da investigação V03 foram ouvidos rapidamente e todos continuam abafados. O primeiro áudio `L:/BrazilHeroes/Benchmarks/.wav` é a referência de clareza, volume percebido e definição dos instrumentos. Não tratar EQ, redução de bits ou aumento de volume como solução homologada.
+
+### Diagnóstico
+
+- Referência original: 15 s, 48 kHz/24 bits estéreo, seed 42, sessão `441e573c526942348ed26a3f11a6ad43`. SHA-256 `f7dd61d031c970d3bd427762c83c24289c2831f1f130e82ef13de73244ac7c38`, idêntico a `SMOKE-REPLICA-15s.wav`. Prompt original: Energetic melodic alternative rock, distorted electric guitars, driving bass, live drums, instrumental, 160 BPM. Plano: 167 BPM, Si bemol maior, guitarras entrelaçadas limpas/levemente chorused, arpejos, guitarra base overdriven e bateria precisa.
+- Referência e V03 têm o mesmo formato e loudness integrado (-16 LUFS). A referência tem 43,93% da energia entre 20–250 Hz, 16,48% entre 2–4 kHz e correlação estéreo 0,590. V03: 53,94%, 6,25% e 0,881. A região 8–16 kHz é até mais forte na V03 (5,65% contra 0,68%); o problema não se resume à falta de agudos. São indicadores de balanço espectral e largura, não uma medida absoluta de qualidade.
+- V02 nos primeiros 15 s: 18,86% de energia em 2–4 kHz; entre 30–45 s: 5,98%. V03 já começa com 10,70% e chega a 3,68% entre 75–90 s. A perda de presença ocorre durante a música, mas os arranjos e vocais também mudam; não atribuir causalidade somente ao streaming.
+- Código instalado ACE em `6a0c54c`, sem alterações locais: LM 8-bit/vLLM, loop depth 2, DiT PyTorch CUDA, midpoint 16 intervalos (32 avaliações), guidance 1, streaming de 768 frames/30,72 s. O modelo planeja e cria tokens; DiT renderiza latentes; decoder sintetiza 48 kHz estéreo. A documentação oficial de prompting recomenda notas de arranjo nos tags da letra. A opção whole-song desliga streaming; API permite BPM, tonalidade, sampler, steps, CFG e sampling.
+- Issue pública [#17](https://github.com/ACE-Music/ACE-Music-V1-Flash/issues/17) relata colapso de tokens em Windows/NVIDIA com INT8/streaming, sintoma diferente do abafamento. Nos checkpoints locais, V03 tem 4.493 tokens musicais com repetição consecutiva máxima de 2; referência 375 tokens e máximo de 1. Não há evidência desse colapso na V03.
+
+### Seis novas gerações controladas
+
+Pasta `L:/BrazilHeroes/Benchmarks/V04-Quality/`, WAVs completos, decodificados integralmente com FFmpeg, loudness medido -16 LUFS em todos. Cada WAV tem um JSON de recibo da API com sessão, parâmetros e duração do processo. Script versionado: [tools/quality_probe.py](../tools/quality_probe.py). Nenhum original substituído. Nenhum teste publicado externamente.
+
+| Arquivo | Variação | Duração s | 2–4 kHz % | Correlação estéreo | Tempo s |
+|---|---|---:|---:|---:|---:|
+| studio42.wav | Prompt de estúdio, Caio/Luna, tags por seção, seed 42 | 44,68 | 5,61 | 0,787 | 30,20 |
+| studio123.wav | Mesmo pedido, seed 123 | 45,00 | 5,36 | 0,857 | 30,17 |
+| steps32.wav | studio42, midpoint 32 intervalos (64 avaliações) | 44,68 | 5,62 | 0,785 | 44,25 |
+| gold45.wav | Prompt instrumental original, seed 42, 45 s solicitados | 44,80 | 9,20 | 0,794 | 30,31 |
+| instrumental.wav | Prompt studio42 sem vocais/letra | 45,00 | 10,14 | 0,735 | 28,14 |
+| whole.wav | studio42, renderização integral sem streaming | 44,68 | 7,46 | 0,655 | 24,12 |
+
+Comparações controladas: studio42, steps32 e whole têm a mesma sequência de 1.117 tokens musicais quando comparados com studio42. Dobrar os intervalos do solver não alterou materialmente o balanço espectral; whole-song aumentou a presença medida e reduziu a correlação entre canais, com a mesma composição tokenizada. Isso merece audição prioritária, não prova melhora perceptiva. gold45 mudou tonalidade planejada (Dó sustenido maior), logo não é uma extensão literal do áudio de 15 s. A referência original continua superior no indicador de presença, sem que se possa extrapolar um resultado instrumental de 15 s para um dueto inteiro. Os novos testes aguardam audição humana.
+
+### Caminho para padrão profissional
+
+1. Aprovar a qualidade de origem em amostras curtas de estúdio (voz clara, guitarra definida, baixo sem excesso, bateria com ataque, estéreo consistente). Priorizar ouvir whole.wav, depois studio42.wav e instrumental.wav, comparando com .wav. Usar seleção de seeds, arranjos menos densos e tags de voz por seção. Preservar letra e referências originais; testar planejamento ABC quando a melodia precisar ser fixada.
+2. Validar a opção whole-song em duração integral somente após verificar recursos: GPU observada ~13,7–14,1 GiB usados de 16 GiB com serviço residente. O teste de 45 s foi concluído; 180 s não foi homologado.
+3. Isolar precisão do decoder com os mesmos latentes salvos (FP16 atual por padrão CUDA versus FP32, opção ACEMUSIC_DECODER_HALF=0) em ambiente separado quando houver memória. Testar precisão do LM e encoders de texto (ACEMUSIC_ENCODER_BITS=0/4/8) apenas com configuração controlada, sem reinstalar ou interromper o serviço atual sem necessidade. Não confundir quantização de modelos com resolução PCM.
+4. Se o mix gerado continuar ruim, comparar MiniMax Music 3 já instalado e outros motores locais com a mesma letra e critérios. Depois de selecionar a melhor geração, avaliar separação de stems com [Demucs](https://github.com/facebookresearch/demucs) (vocais, baixo, bateria, outros), edição de mix e masterização própria. Separação estimada não equivale a multitrack original e pode acrescentar artefatos.
+5. Avaliar automaticamente como auxílio, não substituição de audição: [AudioBox Aesthetics](https://github.com/facebookresearch/audiobox-aesthetics), Production Quality; [SongEval](https://huggingface.co/datasets/ASLP-lab/SongEval), estrutura e musicalidade. Verificar instalação/licença e comparar com o padrão BRH antes de selecionar por score.
+
+Referências: [documentação e código do ACE](https://github.com/ACE-Music/ACE-Music-V1-Flash), [resultados e variações de benchmark](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/RESULTS.md). A meta é produção profissional, não quantidade de faixas. Não considerar master aprovado antes de audição em fones, caixas e celular.
+
 ## BRH-001 V03 — investigação do abafamento
 
 O fundador solicitou testar 44,1 kHz / 16 bits para melhorar a clareza da versão com Luna. O CLI instalado não oferece parâmetros de taxa de amostragem ou profundidade de bits. A inspeção de `source/acemusic/audio_output.py`, `timeline.py` e do decodificador confirmou saída nativa fixa de 48 kHz; o WAV de audição passa por normalização para -16 LUFS e soft clipping antes da quantização em 24 bits. Portanto, converter o WAV para 44,1 kHz / 16 bits é um teste de exportação, não uma nova geração nem redução do custo de inferência.
