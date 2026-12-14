@@ -78,3 +78,5 @@ Conceito aprovado pelo fundador: cada avatar anime se transforma em uma pessoa f
 #### Estado da prova de conceito — Caio
 
 14/12/2026: primeiro retrato fotorrealista gerado exclusivamente no FreeVideo local com MiniMax H3 Image Pruned INT8 ConvRot, usando o avatar original como referência. Seed 42, seis passos, resolução solicitada 1024 × 1024; saída real 2048 × 2048. Tempo 177,13 s; pico alocado na difusão 12,22 GiB. A primeira tentativa falhou por configuração da raiz do FreeVideo; a segunda concluiu após ajuste de `FREEVIDEO_HOME`, sem reinstalar modelos. A imagem, o comparativo, o prompt e os recibos permanecem locais até aprovação. A transição e os demais integrantes ainda não foram gerados.
+
+**Aprovação visual do fundador (14/12/2026):** “caio ficou perfeito”. POC01 passa a ser a referência humana aprovada de Caio, preservada localmente sem regeneração. A publicação dos arquivos continua condicionada a autorização específica.
