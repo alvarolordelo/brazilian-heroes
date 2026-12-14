@@ -372,6 +372,10 @@ A primeira página de audição da BRH está no Sua Música. O álbum e as demai
 
 *A história começou em 14.12.2026.*
 
+© 2026 Brazilian Heroes — **Todos os direitos reservados.**
+
+[BRH Proprietary License 1.0](LICENSE.md) · Projeto artístico proprietário, não open source.
+
 </div>
 
 <details>
