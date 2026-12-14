@@ -1,0 +1,46 @@
+# AGENTS.md — Brazilian Heroes (BRH)
+
+## Início de toda sessão
+1. Leia este arquivo antes de trabalhar. Ele é o ponto de entrada; não releia todos os documentos nem repita tarefas concluídas.
+2. Confira a branch `main`, o último commit e somente os arquivos pertinentes à solicitação. Se trabalhar no PC, verifique `git status` e sincronize sem sobrescrever alterações locais.
+3. Consulte o estado atual abaixo. Diferencie aprovado, implementado, em teste e pendente. Nunca afirme que algo está salvo ou homologado sem verificar.
+4. Execute a próxima tarefa solicitada, sem repetir testes/documentação já realizados. Registre novos resultados no arquivo adequado e atualize este estado apenas quando necessário.
+5. Antes de concluir, confirme o commit/push e o resultado verificável. Informe bloqueios e testes pendentes.
+
+## Identidade
+- Nome: Brazilian Heroes; sigla BRH; banda virtual brasileira de rock alternativo com energia J-Rock, letras PT-BR.
+- Referência de energia: Asian Kung-Fu Generation; criar música original, não reproduzir gravações alheias.
+- Slogan: Hype Maximum. Volume Maximum.
+- Primeiro single: BRH-001 — A Força pra Mudar. Álbum de estreia: BRH-A001 — Força e Coragem 2027.
+- Formação atual: Caio (vocal/guitarra base), Dante (guitarra solo), Ícaro (baixo), Theo (bateria), Luna (vocal/guitarra de apoio). Nomes e funções são a formação de trabalho; não alterar arbitrariamente.
+- Estética anime rock, verde/amarelo/preto/creme, motivos brasileiros nas roupas.
+
+## Organização e regras
+| Arquivo/pasta | Finalidade |
+|---|---|
+| README.md | Vitrine artística one-page: Singles, Álbuns, A banda, Videoclipes, Onde ouvir. Separar seções; evitar textos técnicos e navegação desnecessária. |
+| docs/estudio.md | Dados técnicos, benchmarks, modelos, planejamento e distribuição. |
+| videoclipes/README.md | Identidade e continuidade visual dos personagens; acervo e status das pranchas. |
+| assets/avatares/ | Retratos originais dos cinco integrantes; preservar. |
+| assets/personagens/ | Destino das pranchas e referências visuais versionadas; criar conforme os arquivos forem incorporados. |
+| audio/ | MP3 das demos e benchmarks existentes; não substituir sem aprovação. |
+| letras/ | Letras versionadas. |
+| index.html | Player HTML local; site não publicado. |
+
+- Players no README: manter o padrão aprovado de `<details><summary>▶ Ouvir</summary>` dentro da célula da música, com URL de anexo de vídeo em linha própria, cercada por linhas em branco. O GitHub converte a URL em player nativo. Não usar links raw MP3 como botão de audição. Não expandir players por padrão. Validar a renderização após alterações.
+- Repositório privado. Não tornar público, publicar demos ou ativar distribuição sem autorização. Sua Música e Spotify são destinos planejados, não perfis ativos confirmados.
+- Preservar referências anteriores, resultados negativos, arquivos originais e histórico. Documentação técnica fora da vitrine. Commits semânticos com escopo e detalhes quando necessário.
+- Para videoclipes: usar referências canônicas aprovadas, preservar rosto, cabelo, roupa, acessórios, instrumento e lateralidade. Gerar vistas frente/perfil/costas, expressões e poses. Identificar variações como propostas, sem alterar o avatar original.
+
+## Estado verificado — 14/12/2026
+- [x] Repositório privado, discografia e avatares originais dos cinco integrantes.
+- [x] Demos V01 e V02 do primeiro single, com MP3 e player nativo compacto. O usuário confirmou o funcionamento.
+- [x] README artístico separado em cinco seções; documentação técnica migrada (`37ddcfd`).
+- [x] ACE Music V1 Flash operacional; V02 com recepção positiva. Consultar `docs/estudio.md` para métricas, demais modelos e pendências técnicas; não repetir benchmarks já registrados.
+- [x] Guia de continuidade visual em `videoclipes/README.md`.
+- [ ] Pranchas visuais preliminares geradas na conversa; confirmar presença dos arquivos no Git antes de marcar incorporadas. Aprovação visual e referências individuais de alta resolução ainda pendentes.
+- [ ] Aprovar versão final da música, repertório, identidade vocal, referências visuais e videoclipe.
+- [ ] Publicar apenas material aprovado; distribuição ainda não iniciada.
+
+## Ambiente de trabalho
+PC Windows, checkout `L:/BrazilHeroes/repo`, produções em `L:/BrazilHeroes/`, modelos em `L:/ia/`. RTX 5060 Ti 16 GB. Usar os caminhos existentes; não reinstalar ou duplicar modelos sem necessidade. O ambiente local pode mudar: verificar antes de executar comandos.
