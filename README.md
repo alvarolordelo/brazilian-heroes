@@ -114,9 +114,21 @@ O primeiro Smoke instrumental de 15 segundos é nosso padrão auditivo. A demo c
 | Teste | Situação |
 | :--- | :--- |
 | Smoke 15 s, seed 42 | Referência; réplica com SHA-256 idêntico |
-| Smoke 30 s, seed 123 | Melhora auditiva confirmada |
-| Smoke 60 / 120 / 180 s, seed 123 | Série de homologação iniciada |
-| BRH-001 V02, 180 s, seed 123 | Teste vocal planejado na mesma série |
+| [Smoke 30 s, seed 123](audio/SMOKE-seed123-30s.mp3) | Melhora auditiva confirmada |
+| [Smoke 60 s](audio/SMOKE-seed123-60s.mp3) | Gerado; avaliação auditiva pendente |
+| [Smoke 120 s](audio/SMOKE-seed123-120s.mp3) | Gerado; avaliação auditiva pendente |
+| [Smoke 180 s](audio/SMOKE-seed123-180s.mp3) | Gerado; avaliação auditiva pendente |
+| [BRH-001 V02, 180 s, seed 123](audio/BRH-001-ACE-v02.mp3) | Gerado com vocal solicitado; avaliação auditiva pendente |
+
+| Duração efetiva | Energia 2–4 kHz | Correlação estéreo |
+| :--- | ---: | ---: |
+| 30,00 s instrumental | 17,68% | 0,921 |
+| 59,88 s instrumental | 13,15% | 0,803 |
+| 119,64 s instrumental | 19,17% | 0,798 |
+| 179,88 s instrumental | 13,10% | 0,863 |
+| 179,92 s V02 vocal | 8,99% | 0,910 |
+
+Os quatro novos WAVs foram lidos integralmente para análise espectral. A tonalidade e o arranjo variaram, e o teste vocal também alterou o prompt: os resultados não isolam completamente os fatores de qualidade. A proporção de energia em 2–4 kHz é um indicador de equilíbrio espectral, não uma medida definitiva de qualidade sonora.
 
 Sem tratamento pós-produção nesta série: a prioridade é avaliar a qualidade nativa da geração.
 
