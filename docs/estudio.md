@@ -2,6 +2,8 @@
 
 ## V05 — hipótese de volume percebido nos áudios vocais (14/12/2026)
 
+**Resultado auditivo positivo:** o fundador avaliou `studio42-loud-plus3.wav` e relatou que teve um bom resultado, em contraste com o studio42 original, anteriormente rejeitado por abafamento. Este é o primeiro tratamento de loudness da V05 com retorno positivo. Preservar como referência vocal candidata, sem ainda homologar o master ou concluir que o ganho sozinho explica a melhora (a versão inclui proteção de picos). Priorizar a audição de V03-Luna-loud-plus3.wav e a comparação com studio42-linear-plus1.wav.
+
 Solicitação do fundador: elevar moderadamente o loudness dos renders com pedido de voz para verificar se a percepção de abafamento vem de uma redução de volume. Testes locais em `L:/BrazilHeroes/Benchmarks/V05-Loudness/`, reproduzíveis com [tools/loudness_probe.py](../tools/loudness_probe.py). Cinco arquivos completos com ganho nominal de +3 dB, PCM 48 kHz/24 bits estéreo, sem EQ nem modificação intencional de largura estéreo. Proteção de picos por limitador com oversampling 4x, teto -1,2 dB, sem makeup automático; medição EBU R128 após exportação. Além disso, studio42-linear-plus1.wav usa somente ganho linear +1 dB, sem limitador.
 
 | Fonte | LUFS-I original | LUFS-I +3 dB | dBTP resultante | LUFS 0–15 s original | LUFS 15–30 s original |

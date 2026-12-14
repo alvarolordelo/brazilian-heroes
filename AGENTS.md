@@ -53,6 +53,8 @@
 
 - [x] V05: teste de loudness dos renders vocais (+3 dB com proteção de picos; studio42 também +1 dB linear sem limitador), arquivos em `L:/BrazilHeroes/Benchmarks/V05-Loudness/`, medidas e script `tools/loudness_probe.py` documentados em `docs/estudio.md`. V03 tem introdução mais baixa, mas studio42 e whole têm volume inicial semelhante. A hipótese de queda de volume na entrada da voz não foi confirmada. Aguardar audição antes de aprovar.
 
+- [x] Retorno auditivo positivo para `studio42-loud-plus3.wav` (V05, -13 LUFS, -1,2 dBTP); o studio42 original foi rejeitado. Preservar como referência vocal candidata; verificar V03 Luna +3 e ganho linear antes de fixar uma receita de masterização.
+
 ## Ambiente de trabalho
 
 PC Windows, checkout `L:/BrazilHeroes/repo`, produções em `L:/BrazilHeroes/`, modelos em `L:/ia/`. RTX 5060 Ti 16 GB. Usar os caminhos existentes; não reinstalar ou duplicar modelos sem necessidade. O ambiente local pode mudar: verificar antes de executar comandos.
