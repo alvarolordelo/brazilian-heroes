@@ -69,7 +69,7 @@ O pacote `BRH-primeira-prancha-aprovada.zip` contém o PNG original e cinco reco
 
 ## Direção artística dos Lyric Videos — movimento contínuo
 
-Diretriz do fundador (14/12/2026): **“hoje as coisas são animadas..então nada estático”**. O vídeo deve ser uma peça audiovisual com movimento intencional, não um pôster fixo com legendas. A V03 Cinematic recebeu aprovação da direção artística, especialmente pela integração dos Heroes ao fundo; não confundir essa aprovação com autorização de publicação.
+Diretriz do fundador (14/12/2026): **“hoje as coisas são animadas..então nada estático”**. O vídeo deve ser uma peça audiovisual com movimento intencional, não um pôster fixo com legendas. A V03 Cinematic recebeu aprovação da direção artística, especialmente pela integração dos Heroes ao fundo, seguida de autorização explícita de publicação pública no YouTube.
 
 - Tipografia cinética em tela cheia, com entradas, deslocamentos e mudanças de escala guiados pelo vocal; manter legibilidade e sincronismo.
 - Integrar os cinco Heroes à narrativa visual, preservar sua identidade e animar personagens, camadas, câmera, luz e elementos gráficos conforme a cena. Imagens canônicas podem servir de origem, mas não de enquadramento imóvel prolongado.
@@ -77,7 +77,7 @@ Diretriz do fundador (14/12/2026): **“hoje as coisas são animadas..então nad
 - Cada música deve ter direção própria; não repetir mecanicamente o mesmo template. Paleta e identidade BRH permanecem reconhecíveis.
 - Validar a continuidade do movimento e o sincronismo assistindo ao vídeo completo antes de autorizar lançamento. A V03 usa animação de tipografia, câmera e grafismos sobre imagens dos personagens; atuação corporal animada é uma evolução a testar, não um recurso já homologado.
 
-**Referência local aprovada de direção:** `L:/BrazilHeroes/Lancamentos/BRH-001/BRH-001-Lyric-Video-V03-Cinematic.mp4`. Full HD, 24 fps, 179,56 s; 11 cenas, 1.275 eventos de animação, 291 acentos de energia grave. Preservar V01 e V02 como histórico. O arquivo V03 permanece local; a revisão auditiva do sincronismo e a publicação não foram confirmadas.
+**Referência aprovada e publicada:** [A Força pra Mudar — Official Lyric Video](https://www.youtube.com/watch?v=ILig-4iyMuI). Publicação concluída pelo vidIQ em 14/12/2026, com visibilidade pública solicitada e configurada. Arquivo de origem local `L:/BrazilHeroes/Lancamentos/BRH-001/BRH-001-Lyric-Video-V03-Cinematic.mp4`. Full HD, 24 fps, 179,56 s; 11 cenas, 1.275 eventos de animação, 291 acentos de energia grave. Preservar V01 e V02 como histórico. O MP4 foi validado integralmente; sincronismo vocal baseado em ASR, com interpolação de palavras não reconhecidas. A reprodução pública independente e a declaração de conteúdo sintético no YouTube Studio ainda precisam de conferência. Não republicar o mesmo vídeo.
 
 ## Primeiro videoclipe
 
@@ -85,7 +85,7 @@ Diretriz do fundador (14/12/2026): **“hoje as coisas são animadas..então nad
 
 Conceito aprovado pelo fundador: cada avatar anime se transforma em uma pessoa fotorrealista mantendo sua identidade, e os cinco aparecem lado a lado no encerramento. Usar H3 Image e FreeVideo/MiniMax H3 locais, imagens inicial/final e trilha BRH-001 V04 Studio123. Prova de conceito inicial com Caio. Sequência proposta: Caio, Dante, Ícaro, Theo, Luna (5 s cada), grupo (7 s), logo (3 s). Não substituir referências canônicas. Descarregar ACE Music antes da etapa visual. A representação humana é ficcional, gerada por IA; não apresentar como registro documental de pessoas reais.
 
-**A Força pra Mudar** — em planejamento. Usar a prancha V01 aprovada e os recortes individuais como referências nas cenas, para evitar mudanças de rosto, figurino e instrumentos.
+**A Força pra Mudar** — Lyric Video oficial publicado; eventual videoclipe narrativo distinto permanece em planejamento. Usar a prancha V01 aprovada e os recortes individuais como referências nas cenas, para evitar mudanças de rosto, figurino e instrumentos.
 
 #### Estado da prova de conceito — Caio
 
@@ -110,3 +110,5 @@ Conceito aprovado pelo fundador: cada avatar anime se transforma em uma pessoa f
 **Correction01:** o fundador identificou a origem do defeito na primeira imagem. Foi realizado retoque localizado de ambas as referências com MiniMax H3 Image local, mantendo o rosto aprovado e a composição fora da área da mão. Comparativos e recibos em `L:/BrazilHeroes/BeyondThePixels/Caio/Correction01/`. Nova renderização FL2VA + I2VA iniciada com pegada estável e montagem automática local; ainda não validada como produto final. A aprovação da prévia corrigida precede o trabalho nos demais integrantes.
 
 **Correction01 concluída:** prévia 02 local exportada (158 frames, 24 fps, 512 × 512, 6,583 s). Inspeção de amostras indica melhora anatômica e preservação do rosto e atuação. Oclusão parcial dos dedos impede certificar todos os detalhes da mão. Vídeo aberto no PC para aprovação do fundador, sem publicação.
+
+**Produção dos demais integrantes:** fundador aprovou Caio como padrão inicial e solicitou vídeos prontos para avaliação. Lote local sequencial iniciado para Dante, Ícaro, Theo, Luna e cena coletiva experimental, preservando referências originais, com montagem e verificação técnica por FFprobe. Pasta de entrega privada `L:/BrazilHeroes/BeyondThePixels/Avaliar/`; estado de cada renderização em `production-status.json`. As novas mídias ainda não estão homologadas nem autorizadas para publicação.

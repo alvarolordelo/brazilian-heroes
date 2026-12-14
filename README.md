@@ -18,16 +18,18 @@ Brazilian Heroes é uma banda virtual brasileira que combina a energia do rock a
 
 ### A Força pra Mudar
 
-**BRH-001 · Em produção**
+**BRH-001 · Lançado em 14/12/2026**
 
-[▶ Ouvir no Sua Música](https://suamusica.com.br/alvarolordeloX/a-forca-pra-mudar)
+[![Assista ao Official Lyric Video — A Força pra Mudar](https://i.ytimg.com/vi/ILig-4iyMuI/hqdefault.jpg)](https://www.youtube.com/watch?v=ILig-4iyMuI)
+
+**[▶ Assistir ao Lyric Video oficial no YouTube](https://www.youtube.com/watch?v=ILig-4iyMuI)** · [Ouvir no Sua Música](https://suamusica.com.br/alvarolordeloX/a-forca-pra-mudar)
 
 | Música | Duração | Play | Situação |
 | :--- | :---: | :---: | :--- |
 | A Força pra Mudar · V01 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v01) | Demo inicial |
 | A Força pra Mudar · V02 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v02) | Demo de referência |
 | A Força pra Mudar · V03 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v03) | Luna · teste de segunda voz |
-| **A Força pra Mudar · V04** | 2:59 | [▶ Ouvir](#user-content-audicao-single-v04) | **Studio123 · avaliação positiva** |
+| **A Força pra Mudar · V04** | 2:59 | [▶ Ouvir](#user-content-audicao-single-v04) | **Studio123 · base do lançamento oficial** |
 
 <details>
 <summary><strong>A Força pra Mudar · Demo V01</strong> — player e letra</summary>
@@ -246,7 +248,7 @@ Nossa história vai mudar!
 
 | Faixa | Música | Duração | Play | Situação |
 | :---: | :--- | :---: | :---: | :--- |
-| — | **A Força pra Mudar** · V02 | 2:59 | [▶ Ouvir](#user-content-audicao-album-v02) | Faixa candidata |
+| — | **A Força pra Mudar** | 2:59 | [▶ Lyric Video](https://www.youtube.com/watch?v=ILig-4iyMuI) | Single lançado; faixa candidata |
 | — | Demais faixas | — | — | A definir |
 
 <details>
@@ -349,7 +351,10 @@ Nossa história vai mudar!
 
 | Música | Videoclipe | Situação |
 | :--- | :--- | :--- |
-| A Força pra Mudar | Primeiro videoclipe | Em planejamento |
+| A Força pra Mudar | [▶ Official Lyric Video — V03 Cinematic](https://www.youtube.com/watch?v=ILig-4iyMuI) | Lançado · 14/12/2026 |
+| Beyond the Pixels | Apresentação dos Heroes | Em produção |
+
+O primeiro Lyric Video integra os cinco Heroes a uma composição de anime rock, tipografia cinética e movimento contínuo. Música e arte produzidas com auxílio de inteligência artificial, sob direção artística humana.
 
 ---
 
@@ -357,10 +362,11 @@ Nossa história vai mudar!
 
 | Plataforma | Situação |
 | :--- | :--- |
+| **YouTube** | [▶ Canal oficial Brazilian Heroes Band](https://www.youtube.com/@brazilianheroesband) · [Lyric Video](https://www.youtube.com/watch?v=ILig-4iyMuI) |
 | **Sua Música** | [▶ A Força pra Mudar](https://suamusica.com.br/alvarolordeloX/a-forca-pra-mudar) |
 | **Spotify** | Em breve |
 
-A primeira página de audição da BRH está no Sua Música. O álbum e as demais versões permanecem em produção.
+O primeiro single da BRH está no Sua Música e seu Lyric Video oficial foi publicado no YouTube em 14/12/2026. O álbum permanece em produção.
 
 ---
 
