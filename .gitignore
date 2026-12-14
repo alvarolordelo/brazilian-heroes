@@ -1,0 +1,11 @@
+*.wav
+*.flac
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+.venv/
+__pycache__/
+hf-cache/
+runtime/
+*.log

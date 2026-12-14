@@ -1,2 +1,128 @@
-# brazil-heroes
-BRH - Brazil Heroes | Banda brasileira de rock alternativo e J-Rock produzida com IA
+<div align="center">
+
+<img src="assets/brh-banner.svg" alt="BRH — Brazil Heroes. Hype Maximum." width="100%" />
+
+![Status](https://img.shields.io/badge/STATUS-EM%20PRODUÇÃO-188447?style=for-the-badge) ![Genre](https://img.shields.io/badge/SOM-J--ROCK%20%2F%20ALT%20ROCK-DBAD32?style=for-the-badge) ![Language](https://img.shields.io/badge/VOCAL-PT--BR-23436D?style=for-the-badge) ![AI](https://img.shields.io/badge/PRODUÇÃO-IA%20LOCAL-242424?style=for-the-badge)
+
+**Quatro integrantes virtuais. Uma identidade brasileira. Guitarras no máximo.**
+
+*A força para transformar o amanhã começa hoje.*
+
+</div>
+
+---
+
+## 01 / O nascimento da BRH
+
+Brazil Heroes é um projeto de banda virtual brasileira que une a energia do rock alternativo japonês à expressão em português brasileiro. Direção artística humana, composição, interpretação e experimentação com IA local.
+
+Referência de energia: **Asian Kung-Fu Generation**, especialmente *Haruka Kanata*. Guitarras entrelaçadas, baixo presente, bateria orgânica, versos urgentes e refrões que dão vontade de cantar junto. A meta é desenvolver uma identidade própria, não copiar gravações existentes.
+
+## 02 / A Força pra Mudar
+
+<img src="assets/brh-single-001.svg" alt="Single 001 — A Força pra Mudar, demo V01" width="100%" />
+
+> **BRH-001 · DEMO V01 · 14 DE DEZEMBRO DE 2026**
+
+Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diretamente em uma RTX 5060 Ti. A primeira amostra instrumental foi aprovada pelo fundador: **"IMPRESSIONANTE → REPETACULAR"**.
+
+| Ouça | Duração | Status |
+| :--- | :---: | :--- |
+| [Primeiro teste instrumental (MP3)](audio/ace-smoke.mp3) | 0:15 | Aprovado em audição |
+| [A Força pra Mudar — Demo V01 (MP3)](audio/BRH-001-ACE-v01.mp3) | 2:59 | Gerado, aguardando avaliação artística |
+
+<img src="assets/brh-001-waveform.png" alt="Forma de onda real da demo V01" width="100%" />
+
+**Ficha da demo:** 176 BPM · Ré maior · vocal masculino em português solicitado · duas guitarras, baixo e bateria · melodia gerada originalmente, sem áudio de referência importado. Master de trabalho WAV estéreo, 48 kHz/24 bits. Os MP3 são cópias de audição.
+
+### Letra — versão de trabalho
+
+>  O tempo corre e eu não vou parar<br>
+>  Há tantos sonhos pra realizar<br>
+>  Mesmo que tentem me impedir<br>
+> Existe um fogo dentro de mim
+>
+>  Romper as correntes<br>
+>  Vencer o temor<br>
+>  Erguer a cabeça<br>
+> Enfrentar toda dor
+>
+>  **A força pra mudar!**<br>
+>  Ninguém pode arrancar!<br>
+>  O amanhã está em nossas mãos<br>
+> A liberdade em nossos corações
+>
+>  A força pra vencer!<br>
+>  A coragem de viver!<br>
+>  Não importa o que virá<br>
+> Nossa história vai mudar!
+
+>  Não quero apenas sobreviver<br>
+>  Há um novo mundo pra construir<br>
+>  Se cada queda me faz aprender<br>
+> Nenhuma sombra vai me impedir
+>
+>  Mesmo contra a tempestade<br>
+>  Carregamos a verdade<br>
+>  Enquanto houver alguém de pé<br>
+> Seguiremos com a nossa fé
+
+*Solo de guitarra · Refrão final · Outro.* A versão integral utilizada na geração está em [letras/BRH-001-v01.txt](letras/BRH-001-v01.txt). A fidelidade dos vocais à letra ainda precisa de avaliação em audição.
+
+## 03 / A banda
+
+| Integrante | Instrumento | Identidade |
+| :--- | :--- | :--- |
+| **01 — FRONTMAN** | Vocal e guitarra base | Energia, urgência e expressão |
+| **02 — LEAD** | Guitarra solo | Melodia e riffs marcantes |
+| **03 — BASS** | Baixo | Groove e pulsação melódica |
+| **04 — DRUMS** | Bateria | Impacto, velocidade e dinâmica |
+
+Quatro personagens fictícios. Conceitos de avatares em anime seinen já gerados, com paleta verde, amarelo, preto e creme. Nomes, arte definitiva e identidades vocais ainda serão definidos. Os arquivos de imagem dos personagens ainda precisam ser incorporados ao repositório.
+
+## 04 / Estúdio local · tecnologia e benchmarks
+
+| Modelo | Situação | Resultado |
+| :--- | :--- | :--- |
+| [ACE Music V1 Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) | **Operacional no L:** | Instrumental e demo completa gerados |
+| [MiniMax Music 3](https://huggingface.co/MiniMaxAI/MiniMax-Music3) | Instalado no L: | CUDA reconhecida; geração ainda não validada |
+| SheetSage2 | Pendente | Experimentos com áudio de referência |
+
+| Métrica ACE | Teste instrumental | Demo BRH-001 |
+| :--- | ---: | ---: |
+| Áudio gerado | 15,0 s | 179,84 s |
+| Tempo após carregar modelos | ~12 s | 132,4 s |
+| Formato master | WAV 48 kHz/24 bits estéreo | WAV 48 kHz/24 bits estéreo |
+| VRAM ocupada após teste | ~13,39 GiB | Não medida |
+| Inicialização a frio | 679,8 s | Serviço reutilizado |
+| Validação | WAV integralmente legível | WAV integralmente legível |
+
+**Hardware:** RTX 5060 Ti 16 GB · 32 GB RAM · Windows. Instalações em `L:/ia/`, produções em `L:/BrazilHeroes/`. O NVMe H: é reservado para modelos que se beneficiam dele; cópias antigas ainda aguardam remoção após homologação.
+
+## 05 / Roadmap — da ideia ao palco
+
+- [x] Definir nome, gênero e primeiro single
+- [x] Criar GitHub privado da banda
+- [x] Gerar conceitos visuais dos quatro integrantes
+- [x] Instalar os dois modelos e copiar para L:
+- [x] Validar primeiro som instrumental no ACE
+- [x] Gerar a primeira demo completa em português (vocais solicitados)
+- [ ] Avaliar letra, pronúncia, melodia e mixagem da demo
+- [ ] Incorporar avatares e definir nomes dos integrantes
+- [ ] Homologar geração musical do MiniMax e comparar desempenho
+- [ ] Instalar SheetSage2 e testar referência de áudio autorizada
+- [ ] Consolidar identidade vocal e instrumental da BRH
+- [ ] Finalizar single, capa e videoclipe
+- [ ] Verificar direitos de adaptação e condições de distribuição dos modelos antes do lançamento
+
+---
+
+<div align="center">
+
+**BRAZIL HEROES — BRH**
+
+**HYPE MAXIMUM. VOLUME MAXIMUM.**
+
+*A história começou em 14.12.2026.*
+
+</div>
