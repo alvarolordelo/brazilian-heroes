@@ -82,3 +82,5 @@ Conceito aprovado pelo fundador: cada avatar anime se transforma em uma pessoa f
 **Aprovação visual do fundador (14/12/2026):** “caio ficou perfeito”. POC01 passa a ser a referência humana aprovada de Caio, preservada localmente sem regeneração. A publicação dos arquivos continua condicionada a autorização específica.
 
 **Transition01:** teste FL2VA concluído com MiniMax H3 Video INT8 ConvRot local, seed 42, oito passos, passagem única, 512 × 512, 124 frames a 24 fps (5,17 s). Exportação H.264/AAC validada por FFprobe. A avaliação artística do vídeo ainda está pendente; nenhum MP4 inédito foi publicado.
+
+**Avaliação da Transition01:** inspeção visual autorizada dos frames mostra anime nos frames 0–1 e aparência predominantemente humana a partir do frame 2 (~0,083 s). A identidade e composição permanecem consistentes, mas não há metamorfose gradual perceptível. Resultado técnico válido, padrão cinematográfico não homologado. Proposta para Transition02: manter os extremos aprovados e testar três quadros intermediários em 25%, 50% e 75% da duração. Não repetir nos demais personagens até validar a transição.
