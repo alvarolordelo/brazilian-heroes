@@ -59,6 +59,7 @@
 
 - [x] V04 Studio123 integral gerada (seed 123, 167 BPM, 179,56 s, letra completa), master +3 dB em -13,1 LUFS e MP3 320 kbps. Fundador avaliou positivamente e autorizou incluir no GitHub privado; referência de audição V04 em Singles. Identidade vocal e lançamento público ainda não homologados.
 - Próximo projeto: apresentação Beyond the Pixels, transformação dos avatares aprovados em pessoas fotorrealistas usando FreeVideo/MiniMax H3 local. Prova de conceito com Caio; manter identidade e usar V04 como trilha. Descarregar ACE Music antes de gerar imagens/vídeos.
+- Beyond the Pixels (14/12/2026): `main` sincronizada no início (`62e146b`); visibilidade pública confirmada. Hashes da prancha coletiva V01 e recorte Caio conferidos. GPU RTX 5060 Ti com 1713/16311 MiB ocupados antes do teste; nenhum modelo de áudio listado. H3 Image INT8, VAE e encoder NVFP4 encontrados no NVMe. POC Caio com avatar original, 1024 × 1024, seed 42, seis passos; primeira tentativa falhou na verificação de kernels por raiz FreeVideo ausente no ambiente do processo. Segunda tentativa iniciada com `FREEVIDEO_HOME` apontando à instalação existente, sem reinstalação. Prompt, script e logs/recibos preservados localmente em `L:/BrazilHeroes/BeyondThePixels/Caio/POC01/`. Resultado ainda não homologado; não publicar ativos inéditos no repositório público nem iniciar transições antes da aprovação da imagem.
 
 ## Ambiente de trabalho
 
