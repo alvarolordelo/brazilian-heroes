@@ -28,24 +28,41 @@ Referência de energia: **Asian Kung-Fu Generation**, especialmente *Haruka Kana
 
 Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diretamente em uma RTX 5060 Ti. A primeira amostra instrumental foi aprovada pelo fundador: **"IMPRESSIONANTE → REPETACULAR"**.
 
-| Ouça | Duração | Status |
-| :--- | :---: | :--- |
-| ▶ [A Força pra Mudar — Demo V01](#player-demo-v01) · [Arquivo](audio/BRH-001-ACE-v01.mp3) | 2:59 | Demo; aguardando refinamento |
-| ▶ [A Força pra Mudar — Demo V02](#player-demo-v02) · [Arquivo](audio/BRH-001-ACE-v02.mp3) | 2:59 | Recepção muito positiva; sensação de show ao vivo |
+<table>
+<tr><th>Música</th><th>Play</th><th>Duração</th><th>Status</th></tr>
+<tr>
+<td>A Força pra Mudar — Demo V01<br><a href="audio/BRH-001-ACE-v01.mp3">Arquivo MP3</a></td>
+<td>
 
-> **Audição V02:** o fundador destacou a sensação de uma apresentação ao vivo e a emoção da interpretação. Essa energia de palco passa a ser uma referência artística da BRH. A versão ainda é uma demo, não uma gravação de show real nem um master definitivo.
-
-Os botões ▶ levam aos players de audição abaixo, sem necessidade de baixar o MP3. Os arquivos originais continuam disponíveis nos links **Arquivo**. O GitHub pode iniciar o player silenciado; nesse caso, ative o som no controle de volume. As demos continuam privadas e não constituem lançamentos oficiais.
-
-#### Player Demo V01
+<details><summary>▶ Ouvir</summary>
 
 https://github.com/user-attachments/assets/93d91428-337f-4c86-b82d-1314642490a5
 
-#### Player Demo V02
+</details>
+
+</td>
+<td align="center">2:59</td>
+<td>Demo; aguardando refinamento</td>
+</tr>
+<tr>
+<td>A Força pra Mudar — Demo V02<br><a href="audio/BRH-001-ACE-v02.mp3">Arquivo MP3</a></td>
+<td>
+
+<details><summary>▶ Ouvir</summary>
 
 https://github.com/user-attachments/assets/ce207915-ff95-483f-aca0-c5b5df421b92
 
-Os players utilizam cópias MP4 com visualização da forma de onda e áudio AAC, sem alterar os MP3 originais. Caso a prévia não seja exibida no README, abra os [players de audição na issue privada #1](https://github.com/alvarolordelo/brazilian-heroes/issues/1). O [player HTML](index.html) continua disponível para execução local e futura publicação de faixas aprovadas.
+</details>
+
+</td>
+<td align="center">2:59</td>
+<td>Recepção muito positiva; sensação de show ao vivo</td>
+</tr>
+</table>
+
+> **Audição V02:** o fundador destacou a sensação de uma apresentação ao vivo e a emoção da interpretação. Essa energia de palco passa a ser uma referência artística da BRH. A versão ainda é uma demo, não uma gravação de show real nem um master definitivo.
+
+Clique em **▶ Ouvir** na linha da música para expandir o player. Pressione play e ative o som se necessário; recolha o player pelo mesmo botão. As cópias de audição são MP4 com forma de onda e áudio AAC; os MP3 originais permanecem disponíveis. Demos privadas, sem lançamento oficial. [Players alternativos na issue privada #1](https://github.com/alvarolordelo/brazilian-heroes/issues/1).
 
 <img src="assets/brh-001-waveform.png" alt="Forma de onda real da demo V01" width="100%" />
 
@@ -93,10 +110,24 @@ Os players utilizam cópias MP4 com visualização da forma de onda e áudio AAC
 
 **Álbum de estreia · 2027 · Em produção**
 
-| Faixa | Música | Situação |
-| :---: | :--- | :--- |
-| — | **A Força pra Mudar** · [▶ Ouvir demo V02](#player-demo-v02) | Candidata ao álbum; single em desenvolvimento |
-| — | Demais faixas | A definir |
+<table>
+<tr><th>Faixa</th><th>Música</th><th>Play</th><th>Situação</th></tr>
+<tr>
+<td align="center">—</td>
+<td><strong>A Força pra Mudar</strong> · Demo V02</td>
+<td>
+
+<details><summary>▶ Ouvir</summary>
+
+https://github.com/user-attachments/assets/ce207915-ff95-483f-aca0-c5b5df421b92
+
+</details>
+
+</td>
+<td>Candidata ao álbum; single em desenvolvimento</td>
+</tr>
+<tr><td align="center">—</td><td>Demais faixas</td><td>—</td><td>A definir</td></tr>
+</table>
 
 A ordem definitiva, a quantidade de faixas, a capa final e a data exata de lançamento serão definidas durante a produção. A arte acima é uma proposta visual provisória. Não há lançamento público confirmado.
 
