@@ -219,13 +219,19 @@ Nossa história vai mudar!
 <details>
 <summary>Identidade visual dos integrantes</summary>
 
-| Integrante | Referência atual |
-| :--- | :--- |
-| Caio | [Retrato](assets/avatares/caio.jpg) |
-| Dante | [Retrato](assets/avatares/dante.jpg) |
-| Ícaro | [Retrato](assets/avatares/icaro.jpg) |
-| Theo | [Retrato](assets/avatares/theo.jpg) |
-| Luna | [Retrato](assets/avatares/luna.jpg) |
+<img src="assets/personagens/banda-prancha-v01.png" alt="BRH — prancha oficial dos cinco integrantes" width="100%" />
+
+**Referências individuais**
+
+<img src="assets/personagens/caio/prancha-v01.png" alt="Caio — identidade visual" width="100%" />
+
+<img src="assets/personagens/dante/prancha-v01.png" alt="Dante — identidade visual" width="100%" />
+
+<img src="assets/personagens/icaro/prancha-v01.png" alt="Ícaro — identidade visual" width="100%" />
+
+<img src="assets/personagens/theo/prancha-v01.png" alt="Theo — identidade visual" width="100%" />
+
+<img src="assets/personagens/luna/prancha-v01.png" alt="Luna — identidade visual" width="100%" />
 
 [Acervo de personagens e continuidade visual](videoclipes/README.md)
 

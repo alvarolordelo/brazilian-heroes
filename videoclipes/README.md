@@ -4,7 +4,9 @@
 
 Os cinco retratos existentes são a referência inicial. As características abaixo são propostas de continuidade, não uma mudança dos avatares. A primeira prancha coletiva gerada em 14/12/2026 (três painéis na primeira linha: Caio, Dante, Ícaro; dois na segunda: Theo, Luna) foi aprovada pelo fundador: “a 1 gerada ja ta perfeita”. Ela é a referência visual canônica V01. Não regenerar nem substituir sem autorização. As outras propostas não foram aprovadas.
 
-**Arquivo aprovado:** `assets/personagens/banda-prancha-v01.png` (destino planejado; transferência ainda pendente). PNG 1536 × 1024, SHA-256 `13fdcfdd202068ac2e6a86646069c2d10fbd71d17ad76a226db45320afcefcea`. Os recortes individuais devem vir desta mesma imagem, não de outras gerações.
+**Arquivo aprovado:** [Prancha coletiva V01](../assets/personagens/banda-prancha-v01.png). PNG 1536 × 1024, SHA-256 `13fdcfdd202068ac2e6a86646069c2d10fbd71d17ad76a226db45320afcefcea`. Os cinco recortes individuais foram incorporados a partir desta mesma imagem, sem regeneração.
+
+![Prancha coletiva oficial BRH](../assets/personagens/banda-prancha-v01.png)
 
 | ID | Integrante | Função | Avatar original |
 |---|---|---|---|
@@ -18,11 +20,11 @@ Os cinco retratos existentes são a referência inicial. As características aba
 
 | Integrante | Traços a preservar | Prancha nova |
 |---|---|---|
-| Caio | Cabelo preto despenteado, jaqueta escura, camiseta com motivo brasileiro, guitarra base | Aprovada na prancha coletiva; arquivo pendente |
-| Dante | Cabelo castanho escuro ondulado, jaqueta preta, colar e guitarra elétrica | Aprovada na prancha coletiva; arquivo pendente |
-| Ícaro | Pele negra, cabelo curto crespo, jaqueta verde com faixas amarelas, baixo de quatro cordas | Aprovada na prancha coletiva; arquivo pendente |
-| Theo | Cabelo escuro cacheado, camiseta escura, baquetas e bateria | Aprovada na prancha coletiva; arquivo pendente |
-| Luna | Cabelo longo ondulado escuro, camiseta verde com bandeira brasileira, argolas, tatuagem no braço e guitarra | Aprovada na prancha coletiva; arquivo pendente |
+| Caio | Cabelo preto despenteado, jaqueta escura, camiseta com motivo brasileiro, guitarra base | [V01](../assets/personagens/caio/prancha-v01.png) |
+| Dante | Cabelo castanho escuro ondulado, jaqueta preta, colar e guitarra elétrica | [V01](../assets/personagens/dante/prancha-v01.png) |
+| Ícaro | Pele negra, cabelo curto crespo, jaqueta verde com faixas amarelas, baixo de quatro cordas | [V01](../assets/personagens/icaro/prancha-v01.png) |
+| Theo | Cabelo escuro cacheado, camiseta escura, baquetas e bateria | [V01](../assets/personagens/theo/prancha-v01.png) |
+| Luna | Cabelo longo ondulado escuro, camiseta verde com bandeira brasileira, argolas, tatuagem no braço e guitarra | [V01](../assets/personagens/luna/prancha-v01.png) |
 
 ## Fichas de continuidade — V01
 
@@ -55,7 +57,7 @@ A primeira prancha aprovada é a autoridade visual. Os avatares originais perman
 
 ## Acervo e integridade
 
-O pacote `BRH-primeira-prancha-aprovada.zip` contém o PNG original e cinco recortes individuais, sem nova geração. Os caminhos, dimensões e hashes estão em [manifest.json](../assets/personagens/manifest.json). O pacote foi preparado no ambiente da conversa; a importação binária para o GitHub permanece pendente. Os recortes mantêm a resolução nativa da prancha e não devem ser tratados como imagens independentes de alta resolução.
+O pacote `BRH-primeira-prancha-aprovada.zip` contém o PNG original e cinco recortes individuais, sem nova geração. Os seis arquivos foram extraídos para o repositório após validação da integridade do ZIP e dos hashes SHA-256. Os caminhos, dimensões e hashes estão em [manifest.json](../assets/personagens/manifest.json). Os recortes mantêm a resolução nativa da prancha e não devem ser tratados como imagens independentes de alta resolução.
 
 ## Padrão para geração de cenas
 
@@ -67,4 +69,4 @@ O pacote `BRH-primeira-prancha-aprovada.zip` contém o PNG original e cinco reco
 
 ## Primeiro videoclipe
 
-**A Força pra Mudar** — em planejamento. Prioridade: incorporar a prancha V01 aprovada e usar suas referências nas cenas, para evitar mudanças de rosto, figurino e instrumentos.
+**A Força pra Mudar** — em planejamento. Usar a prancha V01 aprovada e os recortes individuais como referências nas cenas, para evitar mudanças de rosto, figurino e instrumentos.

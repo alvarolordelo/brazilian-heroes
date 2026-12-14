@@ -22,7 +22,7 @@
 | docs/estudio.md | Dados técnicos, benchmarks, modelos, planejamento e distribuição. |
 | videoclipes/README.md | Identidade e continuidade visual dos personagens; acervo e status das pranchas. |
 | assets/avatares/ | Retratos originais dos cinco integrantes; preservar. |
-| assets/personagens/ | Destino das pranchas e referências visuais versionadas; criar conforme os arquivos forem incorporados. |
+| assets/personagens/ | Prancha coletiva V01 aprovada, cinco recortes individuais e manifesto de integridade; preservar como referência canônica. |
 | audio/ | MP3 das demos e benchmarks existentes; não substituir sem aprovação. |
 | letras/ | Letras versionadas. |
 | index.html | Player HTML local; site não publicado. |
@@ -40,7 +40,8 @@
 - [x] Guia de continuidade visual em `videoclipes/README.md`.
 - [x] A primeira prancha coletiva gerada em 14/12/2026 (três painéis na primeira linha: Caio, Dante, Ícaro; dois na segunda: Theo, Luna) foi aprovada pelo fundador: “a 1 gerada ja ta perfeita”. Ela é a referência visual canônica V01. Não regenerar nem substituir sem autorização. As outras propostas não foram aprovadas.
 - [x] Fichas de continuidade dos cinco integrantes documentadas e pacote V01 preparado (PNG original + cinco recortes). Manifesto de integridade em `assets/personagens/manifest.json`.
-- [ ] Importar os seis PNGs do pacote `BRH-primeira-prancha-aprovada.zip` para os caminhos do manifesto; verificar os hashes, atualizar o status do manifesto e exibir as referências no README. Não regenerar a prancha aprovada. A transferência binária do ambiente da conversa para o PC/GitHub ainda está pendente.
+- [x] Seis PNGs do pacote `BRH-primeira-prancha-aprovada.zip` incorporados; hashes SHA-256 conferidos, manifesto atualizado e referências exibidas na seção da banda do README. Não regenerar a prancha aprovada.
+- Próxima etapa solicitada: preparar o perfil BRH no Sua Música e avaliar os requisitos para distribuição do primeiro single; não publicar sem aprovação final.
 - [ ] Aprovar versão final da música, repertório, identidade vocal, videoclipe.
 - [ ] Publicar apenas material aprovado; distribuição ainda não iniciada.
 
