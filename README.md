@@ -20,76 +20,113 @@ Brazilian Heroes é uma banda virtual brasileira que combina a energia do rock a
 
 **BRH-001 · Em produção**
 
-<table>
-<tr><th>Música</th><th>Play</th><th>Duração</th><th>Status</th></tr>
-<tr>
-<td>A Força pra Mudar — Demo V01<br><a href="audio/BRH-001-ACE-v01.mp3">Arquivo MP3</a></td>
-<td>
+| Música | Duração | Play | Situação |
+| :--- | :---: | :---: | :--- |
+| A Força pra Mudar · V01 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v01) | Demo inicial |
+| A Força pra Mudar · V02 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v02) | Demo atual |
 
-<details><summary>▶ Ouvir</summary>
+<details>
+<summary><strong>A Força pra Mudar · Demo V01</strong> — player e letra</summary>
+
+<a id="audicao-single-v01"></a>
 
 https://github.com/user-attachments/assets/93d91428-337f-4c86-b82d-1314642490a5
 
+<sub>2:59 · Demo · <a href="audio/BRH-001-ACE-v01.mp3">MP3</a> · Ative o som se necessário.</sub>
+
+**Letra — versão de trabalho**
+
+O tempo corre e eu não vou parar<br>
+Há tantos sonhos pra realizar<br>
+Mesmo que tentem me impedir<br>
+Existe um fogo dentro de mim
+
+Romper as correntes<br>
+Vencer o temor<br>
+Erguer a cabeça<br>
+Enfrentar toda dor
+
+A força pra mudar!<br>
+Ninguém pode arrancar!<br>
+O amanhã está em nossas mãos<br>
+A liberdade em nossos corações<br>
+A força pra vencer!<br>
+A coragem de viver!<br>
+Não importa o que virá<br>
+Nossa história vai mudar!
+
+Não quero apenas sobreviver<br>
+Há um novo mundo pra construir<br>
+Se cada queda me faz aprender<br>
+Nenhuma sombra vai me impedir
+
+Mesmo contra a tempestade<br>
+Carregamos a verdade<br>
+Enquanto houver alguém de pé<br>
+Seguiremos com a nossa fé
+
+A força pra mudar!<br>
+Ninguém pode arrancar!<br>
+O amanhã está em nossas mãos<br>
+A liberdade em nossos corações<br>
+A força pra vencer!<br>
+A coragem de viver!<br>
+Não importa o que virá<br>
+Nossa história vai mudar!
+
 </details>
 
-</td>
-<td align="center">2:59</td>
-<td>Demo inicial</td>
-</tr>
-<tr>
-<td>A Força pra Mudar — Demo V02<br><a href="audio/BRH-001-ACE-v02.mp3">Arquivo MP3</a></td>
-<td>
+<details>
+<summary><strong>A Força pra Mudar · Demo V02</strong> — player e letra</summary>
 
-<details><summary>▶ Ouvir</summary>
+<a id="audicao-single-v02"></a>
 
 https://github.com/user-attachments/assets/ce207915-ff95-483f-aca0-c5b5df421b92
 
-</details>
+<sub>2:59 · Demo · <a href="audio/BRH-001-ACE-v02.mp3">MP3</a> · Ative o som se necessário.</sub>
 
-</td>
-<td align="center">2:59</td>
-<td>Demo atual</td>
-</tr>
-</table>
+**Letra — versão de trabalho**
 
-<sub>Abra ▶ Ouvir para escutar. Ative o som se o player iniciar silenciado. Versões de trabalho, ainda não lançadas.</sub>
+O tempo corre e eu não vou parar<br>
+Há tantos sonhos pra realizar<br>
+Mesmo que tentem me impedir<br>
+Existe um fogo dentro de mim
 
-<details>
-<summary>Letra da música</summary>
+Romper as correntes<br>
+Vencer o temor<br>
+Erguer a cabeça<br>
+Enfrentar toda dor
 
->  O tempo corre e eu não vou parar<br>
->  Há tantos sonhos pra realizar<br>
->  Mesmo que tentem me impedir<br>
-> Existe um fogo dentro de mim
->
->  Romper as correntes<br>
->  Vencer o temor<br>
->  Erguer a cabeça<br>
-> Enfrentar toda dor
->
->  **A força pra mudar!**<br>
->  Ninguém pode arrancar!<br>
->  O amanhã está em nossas mãos<br>
-> A liberdade em nossos corações
->
->  A força pra vencer!<br>
->  A coragem de viver!<br>
->  Não importa o que virá<br>
-> Nossa história vai mudar!
+A força pra mudar!<br>
+Ninguém pode arrancar!<br>
+O amanhã está em nossas mãos<br>
+A liberdade em nossos corações<br>
+A força pra vencer!<br>
+A coragem de viver!<br>
+Não importa o que virá<br>
+Nossa história vai mudar!
 
->  Não quero apenas sobreviver<br>
->  Há um novo mundo pra construir<br>
->  Se cada queda me faz aprender<br>
-> Nenhuma sombra vai me impedir
->
->  Mesmo contra a tempestade<br>
->  Carregamos a verdade<br>
->  Enquanto houver alguém de pé<br>
-> Seguiremos com a nossa fé
+Não quero apenas sobreviver<br>
+Há um novo mundo pra construir<br>
+Se cada queda me faz aprender<br>
+Nenhuma sombra vai me impedir
 
-*Letra de trabalho.*
+Mesmo contra a tempestade<br>
+Carregamos a verdade<br>
+Enquanto houver alguém de pé<br>
+Seguiremos com a nossa fé
+
+A força pra mudar!<br>
+Ninguém pode arrancar!<br>
+O amanhã está em nossas mãos<br>
+A liberdade em nossos corações<br>
+A força pra vencer!<br>
+A coragem de viver!<br>
+Não importa o que virá<br>
+Nossa história vai mudar!
 
 </details>
+
 
 ---
 
@@ -101,24 +138,62 @@ https://github.com/user-attachments/assets/ce207915-ff95-483f-aca0-c5b5df421b92
 
 **Álbum de estreia · 2027 · Em produção**
 
-<table>
-<tr><th>Faixa</th><th>Música</th><th>Play</th><th>Situação</th></tr>
-<tr>
-<td align="center">—</td>
-<td><strong>A Força pra Mudar</strong> · Demo V02</td>
-<td>
+| Faixa | Música | Duração | Play | Situação |
+| :---: | :--- | :---: | :---: | :--- |
+| — | **A Força pra Mudar** · V02 | 2:59 | [▶ Ouvir](#user-content-audicao-album-v02) | Faixa candidata |
+| — | Demais faixas | — | — | A definir |
 
-<details><summary>▶ Ouvir</summary>
+<details>
+<summary><strong>A Força pra Mudar · Demo V02</strong> — player e letra</summary>
+
+<a id="audicao-album-v02"></a>
 
 https://github.com/user-attachments/assets/ce207915-ff95-483f-aca0-c5b5df421b92
 
+<sub>2:59 · Demo · <a href="audio/BRH-001-ACE-v02.mp3">MP3</a> · Ative o som se necessário.</sub>
+
+**Letra — versão de trabalho**
+
+O tempo corre e eu não vou parar<br>
+Há tantos sonhos pra realizar<br>
+Mesmo que tentem me impedir<br>
+Existe um fogo dentro de mim
+
+Romper as correntes<br>
+Vencer o temor<br>
+Erguer a cabeça<br>
+Enfrentar toda dor
+
+A força pra mudar!<br>
+Ninguém pode arrancar!<br>
+O amanhã está em nossas mãos<br>
+A liberdade em nossos corações<br>
+A força pra vencer!<br>
+A coragem de viver!<br>
+Não importa o que virá<br>
+Nossa história vai mudar!
+
+Não quero apenas sobreviver<br>
+Há um novo mundo pra construir<br>
+Se cada queda me faz aprender<br>
+Nenhuma sombra vai me impedir
+
+Mesmo contra a tempestade<br>
+Carregamos a verdade<br>
+Enquanto houver alguém de pé<br>
+Seguiremos com a nossa fé
+
+A força pra mudar!<br>
+Ninguém pode arrancar!<br>
+O amanhã está em nossas mãos<br>
+A liberdade em nossos corações<br>
+A força pra vencer!<br>
+A coragem de viver!<br>
+Não importa o que virá<br>
+Nossa história vai mudar!
+
 </details>
 
-</td>
-<td>Faixa candidata</td>
-</tr>
-<tr><td align="center">—</td><td>Demais faixas</td><td>—</td><td>A definir</td></tr>
-</table>
 
 ---
 

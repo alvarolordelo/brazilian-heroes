@@ -27,14 +27,14 @@
 | letras/ | Letras versionadas. |
 | index.html | Player HTML local; site não publicado. |
 
-- Players no README: manter o padrão aprovado de `<details><summary>▶ Ouvir</summary>` dentro da célula da música, com URL de anexo de vídeo em linha própria, cercada por linhas em branco. O GitHub converte a URL em player nativo. Não usar links raw MP3 como botão de audição. Não expandir players por padrão. Validar a renderização após alterações.
+- Players no README: tabelas de faixas compactas, sem vídeo dentro de células. O botão `▶ Ouvir` aponta para a âncora interna (`#user-content-audicao-...`) de um painel `<details>` logo abaixo da tabela da própria seção. O painel inicialmente fechado contém player nativo (URL do anexo em linha própria) e letra de trabalho da faixa, além do link MP3. Usar IDs únicos por seção/faixa/versão; manter sumário clicável como alternativa caso o navegador não expanda ao navegar pela âncora. Não usar links raw MP3 como botão de audição. Validar renderização e testar expansão no navegador. Não confundir a reprodução confirmada do padrão anterior com a homologação do layout atual.
 - Repositório privado. Não tornar público, publicar demos ou ativar distribuição sem autorização. Sua Música e Spotify são destinos planejados, não perfis ativos confirmados.
 - Preservar referências anteriores, resultados negativos, arquivos originais e histórico. Documentação técnica fora da vitrine. Commits semânticos com escopo e detalhes quando necessário.
 - Para videoclipes: usar referências canônicas aprovadas, preservar rosto, cabelo, roupa, acessórios, instrumento e lateralidade. Gerar vistas frente/perfil/costas, expressões e poses. Identificar variações como propostas, sem alterar o avatar original.
 
 ## Estado verificado — 14/12/2026
 - [x] Repositório privado, discografia e avatares originais dos cinco integrantes.
-- [x] Demos V01 e V02 do primeiro single, com MP3 e player nativo compacto. O usuário confirmou o funcionamento.
+- [x] Demos V01 e V02 do primeiro single, com MP3 e player nativo compacto. O usuário confirmou a reprodução no padrão anterior; layout com painel abaixo da tabela em teste no navegador.
 - [x] README artístico separado em cinco seções; documentação técnica migrada (`37ddcfd`).
 - [x] ACE Music V1 Flash operacional; V02 com recepção positiva. Consultar `docs/estudio.md` para métricas, demais modelos e pendências técnicas; não repetir benchmarks já registrados.
 - [x] Guia de continuidade visual em `videoclipes/README.md`.
