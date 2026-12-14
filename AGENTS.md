@@ -28,7 +28,7 @@
 | index.html | Player HTML local; site não publicado. |
 
 - Players no README: tabelas de faixas compactas, sem vídeo dentro de células. O botão `▶ Ouvir` aponta para a âncora interna (`#user-content-audicao-...`) de um painel `<details>` logo abaixo da tabela da própria seção. O painel inicialmente fechado contém player nativo (URL do anexo em linha própria) e letra de trabalho da faixa, além do link MP3. Usar IDs únicos por seção/faixa/versão; manter sumário clicável como alternativa caso o navegador não expanda ao navegar pela âncora. Não usar links raw MP3 como botão de audição. Validar renderização e testar expansão no navegador. Não confundir a reprodução confirmada do padrão anterior com a homologação do layout atual.
-- Repositório privado. Não tornar público, publicar demos ou ativar distribuição sem autorização. Sua Música e Spotify são destinos planejados, não perfis ativos confirmados.
+- Repositório privado. Não tornar público, publicar demos ou ativar distribuição sem autorização. Sua Música: primeira página de audição informada pelo fundador; não publicar novas versões sem autorização. Spotify ainda é destino planejado.
 - Preservar referências anteriores, resultados negativos, arquivos originais e histórico. Documentação técnica fora da vitrine. Commits semânticos com escopo e detalhes quando necessário.
 - Para videoclipes: usar referências canônicas aprovadas, preservar rosto, cabelo, roupa, acessórios, instrumento e lateralidade. Gerar vistas frente/perfil/costas, expressões e poses. Identificar variações como propostas, sem alterar o avatar original.
 
@@ -42,9 +42,9 @@
 - [x] Fichas de continuidade dos cinco integrantes documentadas e pacote V01 preparado (PNG original + cinco recortes). Manifesto de integridade em `assets/personagens/manifest.json`.
 - [x] Seis PNGs do pacote `BRH-primeira-prancha-aprovada.zip` incorporados; hashes SHA-256 conferidos, manifesto atualizado e referências exibidas na seção da banda do README. Não regenerar a prancha aprovada.
 - [x] BRH-001 V03 gerada no ACE Music com pedido de segunda voz feminina (Luna), seed 123, letra V01 preservada e duração real 179,72 s. Master WAV validado. A presença e qualidade da segunda voz precisam de audição humana; não declarar identidade vocal homologada. V02 preservada como referência.
-- Próxima etapa solicitada: preparar o perfil BRH no Sua Música e avaliar os requisitos para distribuição do primeiro single; não publicar sem aprovação final.
+- [x] Página de audição A Força pra Mudar no Sua Música informada pelo fundador em captura de tela: https://suamusica.com.br/alvarolordeloX/a-forca-pra-mudar. Player oficial topbar, ID 67739004: https://suamusica.com.br/embed/music/67739004/topbar/1/dark. Link integrado ao README; iframe no index.html local. Disponibilidade e funcionamento externo ainda não verificados independentemente. README GitHub não aceita iframe; preservar os players privados existentes. Não presumir publicação da V03.
 - [ ] Aprovar versão final da música, repertório, identidade vocal, videoclipe.
-- [ ] Publicar apenas material aprovado; distribuição ainda não iniciada.
+- [ ] Validar a página e player do Sua Música; aprovar próximas versões e avaliar distribuição no Spotify.
 
 ## Ambiente de trabalho
 PC Windows, checkout `L:/BrazilHeroes/repo`, produções em `L:/BrazilHeroes/`, modelos em `L:/ia/`. RTX 5060 Ti 16 GB. Usar os caminhos existentes; não reinstalar ou duplicar modelos sem necessidade. O ambiente local pode mudar: verificar antes de executar comandos.

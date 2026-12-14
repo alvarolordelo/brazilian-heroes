@@ -20,6 +20,8 @@ Brazilian Heroes é uma banda virtual brasileira que combina a energia do rock a
 
 **BRH-001 · Em produção**
 
+[▶ Ouvir no Sua Música](https://suamusica.com.br/alvarolordeloX/a-forca-pra-mudar)
+
 | Música | Duração | Play | Situação |
 | :--- | :---: | :---: | :--- |
 | A Força pra Mudar · V01 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v01) | Demo inicial |
@@ -303,10 +305,10 @@ Nossa história vai mudar!
 
 | Plataforma | Situação |
 | :--- | :--- |
-| **Sua Música** | Em breve |
+| **Sua Música** | [▶ A Força pra Mudar](https://suamusica.com.br/alvarolordeloX/a-forca-pra-mudar) |
 | **Spotify** | Em breve |
 
-Ainda não há lançamentos oficiais.
+A primeira página de audição da BRH está no Sua Música. O álbum e as demais versões permanecem em produção.
 
 ---
 
