@@ -32,6 +32,8 @@
 - Preservar referências anteriores, resultados negativos, arquivos originais e histórico. Documentação técnica fora da vitrine. Commits semânticos com escopo e detalhes quando necessário.
 - Para videoclipes: usar referências canônicas aprovadas, preservar rosto, cabelo, roupa, acessórios, instrumento e lateralidade. Gerar vistas frente/perfil/costas, expressões e poses. Identificar variações como propostas, sem alterar o avatar original.
 
+- Direção audiovisual aprovada: movimento intencional contínuo; nada de pôster imóvel com legendas. Integrar os Heroes à composição e animar tipografia, câmera, camadas e personagens conforme a cena. Cada música terá direção visual própria. Consulte a seção de Lyric Videos em `videoclipes/README.md`; V03 Cinematic é a referência artística, ainda local e sem autorização de publicação.
+
 ## Estado verificado — 14/12/2026
 - [x] Repositório privado, discografia e avatares originais dos cinco integrantes.
 - [x] Demos V01 e V02 do primeiro single, com MP3 e player nativo compacto. O usuário confirmou a reprodução no padrão anterior; layout com painel abaixo da tabela em teste no navegador.

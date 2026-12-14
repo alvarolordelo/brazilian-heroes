@@ -67,6 +67,18 @@ O pacote `BRH-primeira-prancha-aprovada.zip` contém o PNG original e cinco reco
 - Manter a identidade do instrumento, proporções e lateralidade consistentes entre cenas.
 - Não alterar os retratos originais. Salvar versões novas em pastas por integrante, com número de versão, e aprovar antes de usar em clipes.
 
+## Direção artística dos Lyric Videos — movimento contínuo
+
+Diretriz do fundador (14/12/2026): **“hoje as coisas são animadas..então nada estático”**. O vídeo deve ser uma peça audiovisual com movimento intencional, não um pôster fixo com legendas. A V03 Cinematic recebeu aprovação da direção artística, especialmente pela integração dos Heroes ao fundo; não confundir essa aprovação com autorização de publicação.
+
+- Tipografia cinética em tela cheia, com entradas, deslocamentos e mudanças de escala guiados pelo vocal; manter legibilidade e sincronismo.
+- Integrar os cinco Heroes à narrativa visual, preservar sua identidade e animar personagens, camadas, câmera, luz e elementos gráficos conforme a cena. Imagens canônicas podem servir de origem, mas não de enquadramento imóvel prolongado.
+- Variar enquadramento, profundidade, composição e movimento entre introdução, versos, refrões, ponte, solo e encerramento. Transições com intenção musical; evitar efeitos repetitivos e flashes agressivos.
+- Cada música deve ter direção própria; não repetir mecanicamente o mesmo template. Paleta e identidade BRH permanecem reconhecíveis.
+- Validar a continuidade do movimento e o sincronismo assistindo ao vídeo completo antes de autorizar lançamento. A V03 usa animação de tipografia, câmera e grafismos sobre imagens dos personagens; atuação corporal animada é uma evolução a testar, não um recurso já homologado.
+
+**Referência local aprovada de direção:** `L:/BrazilHeroes/Lancamentos/BRH-001/BRH-001-Lyric-Video-V03-Cinematic.mp4`. Full HD, 24 fps, 179,56 s; 11 cenas, 1.275 eventos de animação, 291 acentos de energia grave. Preservar V01 e V02 como histórico. O arquivo V03 permanece local; a revisão auditiva do sincronismo e a publicação não foram confirmadas.
+
 ## Primeiro videoclipe
 
 ### Beyond the Pixels — apresentação da banda
