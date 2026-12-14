@@ -55,6 +55,8 @@
 
 - [x] Retorno auditivo positivo para `studio42-loud-plus3.wav` (V05, -13 LUFS, -1,2 dBTP); o studio42 original foi rejeitado. Preservar como referência vocal candidata; verificar V03 Luna +3 e ganho linear antes de fixar uma receita de masterização.
 
+- V05: fundador relata introdução instrumental abafada na audição da Luna após teste +3 dB; não presumir que o loudness corrigiu V03. Próxima comparação: 03/04 em V04-Stereo-AB; depois buscar geração integral com vocais e introdução limpa.
+
 ## Ambiente de trabalho
 
 PC Windows, checkout `L:/BrazilHeroes/repo`, produções em `L:/BrazilHeroes/`, modelos em `L:/ia/`. RTX 5060 Ti 16 GB. Usar os caminhos existentes; não reinstalar ou duplicar modelos sem necessidade. O ambiente local pode mudar: verificar antes de executar comandos.
