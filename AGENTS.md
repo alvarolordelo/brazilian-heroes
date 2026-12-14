@@ -38,8 +38,9 @@
 - [x] README artístico separado em cinco seções; documentação técnica migrada (`37ddcfd`).
 - [x] ACE Music V1 Flash operacional; V02 com recepção positiva. Consultar `docs/estudio.md` para métricas, demais modelos e pendências técnicas; não repetir benchmarks já registrados.
 - [x] Guia de continuidade visual em `videoclipes/README.md`.
-- [ ] Pranchas visuais preliminares geradas na conversa; confirmar presença dos arquivos no Git antes de marcar incorporadas. Aprovação visual e referências individuais de alta resolução ainda pendentes.
-- [ ] Aprovar versão final da música, repertório, identidade vocal, referências visuais e videoclipe.
+- [x] A primeira prancha coletiva gerada em 14/12/2026 (três painéis na primeira linha: Caio, Dante, Ícaro; dois na segunda: Theo, Luna) foi aprovada pelo fundador: “a 1 gerada ja ta perfeita”. Ela é a referência visual canônica V01. Não regenerar nem substituir sem autorização. As outras propostas não foram aprovadas.
+- [ ] Incorporar o PNG original aprovado e seus cinco recortes em `assets/personagens/`; os arquivos ainda não foram transferidos ao Git. Conferir SHA-256 do original no guia visual.
+- [ ] Aprovar versão final da música, repertório, identidade vocal, videoclipe.
 - [ ] Publicar apenas material aprovado; distribuição ainda não iniciada.
 
 ## Ambiente de trabalho
