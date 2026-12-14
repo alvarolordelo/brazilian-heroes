@@ -57,6 +57,9 @@
 
 - V05: fundador relata introdução instrumental abafada na audição da Luna após teste +3 dB; não presumir que o loudness corrigiu V03. Próxima comparação: 03/04 em V04-Stereo-AB; depois buscar geração integral com vocais e introdução limpa.
 
+- [x] V04 Studio123 integral gerada (seed 123, 167 BPM, 179,56 s, letra completa), master +3 dB em -13,1 LUFS e MP3 320 kbps. Fundador avaliou positivamente e autorizou incluir no GitHub privado; referência de audição V04 em Singles. Identidade vocal e lançamento público ainda não homologados.
+- Próximo projeto: apresentação Beyond the Pixels, transformação dos avatares aprovados em pessoas fotorrealistas usando FreeVideo/MiniMax H3 local. Prova de conceito com Caio; manter identidade e usar V04 como trilha. Descarregar ACE Music antes de gerar imagens/vídeos.
+
 ## Ambiente de trabalho
 
 PC Windows, checkout `L:/BrazilHeroes/repo`, produções em `L:/BrazilHeroes/`, modelos em `L:/ia/`. RTX 5060 Ti 16 GB. Usar os caminhos existentes; não reinstalar ou duplicar modelos sem necessidade. O ambiente local pode mudar: verificar antes de executar comandos.

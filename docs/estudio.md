@@ -1,5 +1,9 @@
 # BRH — Estúdio e produção interna
 
+## BRH-001 V04 — Studio123 integral
+
+Fundador avaliou positivamente a amostra studio123-loud-plus3 e solicitou versão integral. Geração ACE sessão 9b604707f35d466089d059fb075cc8db, 179,56 s em 128,75 s, seed 123, 167 BPM e Si bemol maior planejados, streaming, midpoint 16, letra completa com tags de arranjo e pedido de harmonias femininas. Preservados WAV original (-16 LUFS, -0,6 dBTP) e WAV com tratamento +3 dB (-13,1 LUFS, -1,2 dBTP) em L:/BrazilHeroes/Musicas. Conversão MP3 320 kbps, 44,1 kHz, estéreo, validada por decodificação. Script tools/studio123_full.py e recibo JSON local. Fundador disse que a música ficou boa e autorizou incluir V04 no GitHub privado. Não interpretar como confirmação da segunda voz ou autorização de lançamento público.
+
 ## V05 — hipótese de volume percebido nos áudios vocais (14/12/2026)
 
 **Retorno adicional:** após a recomendação de ouvir V03-Luna-loud-plus3.wav, o fundador relatou que a introdução instrumental começa abafada. A melhora em studio42 +3 não deve ser generalizada para a V03. O abafamento percebido antes da entrada vocal indica que a presença da voz naquele instante não é condição necessária para o problema. Ainda pode haver influência do condicionamento global do arranjo vocal. Priorizar a comparação de 03-luna-estereo-original.wav com 04-luna-estereo-ampliado.wav em V04-Stereo-AB, já disponíveis e com loudness igualado, antes de repetir ganho ou EQ.

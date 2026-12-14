@@ -69,4 +69,8 @@ O pacote `BRH-primeira-prancha-aprovada.zip` contém o PNG original e cinco reco
 
 ## Primeiro videoclipe
 
+### Beyond the Pixels — apresentação da banda
+
+Conceito aprovado pelo fundador: cada avatar anime se transforma em uma pessoa fotorrealista mantendo sua identidade, e os cinco aparecem lado a lado no encerramento. Usar H3 Image e FreeVideo/MiniMax H3 locais, imagens inicial/final e trilha BRH-001 V04 Studio123. Prova de conceito inicial com Caio. Sequência proposta: Caio, Dante, Ícaro, Theo, Luna (5 s cada), grupo (7 s), logo (3 s). Não substituir referências canônicas. Descarregar ACE Music antes da etapa visual. A representação humana é ficcional, gerada por IA; não apresentar como registro documental de pessoas reais.
+
 **A Força pra Mudar** — em planejamento. Usar a prancha V01 aprovada e os recortes individuais como referências nas cenas, para evitar mudanças de rosto, figurino e instrumentos.
