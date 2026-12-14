@@ -23,7 +23,8 @@ Brazilian Heroes é uma banda virtual brasileira que combina a energia do rock a
 | Música | Duração | Play | Situação |
 | :--- | :---: | :---: | :--- |
 | A Força pra Mudar · V01 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v01) | Demo inicial |
-| A Força pra Mudar · V02 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v02) | Demo atual |
+| A Força pra Mudar · V02 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v02) | Demo de referência |
+| A Força pra Mudar · V03 | 2:59 | [▶ Ouvir](#user-content-audicao-single-v03) | Luna · teste de segunda voz |
 
 <details>
 <summary><strong>A Força pra Mudar · Demo V01</strong> — player e letra</summary>
@@ -127,6 +128,57 @@ Nossa história vai mudar!
 
 </details>
 
+
+<details>
+<summary><strong>A Força pra Mudar · Demo V03 · Luna</strong> — player e letra</summary>
+
+<a id="audicao-single-v03"></a>
+
+https://github.com/user-attachments/assets/e23877b8-64ba-49cf-a2e2-ba03527e2def
+
+<sub>2:59 · Demo · <a href="audio/BRH-001-ACE-v03.mp3">MP3</a> · Ative o som se necessário.</sub>
+
+**Letra — versão de trabalho**
+
+O tempo corre e eu não vou parar<br>
+Há tantos sonhos pra realizar<br>
+Mesmo que tentem me impedir<br>
+Existe um fogo dentro de mim
+
+Romper as correntes<br>
+Vencer o temor<br>
+Erguer a cabeça<br>
+Enfrentar toda dor
+
+A força pra mudar!<br>
+Ninguém pode arrancar!<br>
+O amanhã está em nossas mãos<br>
+A liberdade em nossos corações<br>
+A força pra vencer!<br>
+A coragem de viver!<br>
+Não importa o que virá<br>
+Nossa história vai mudar!
+
+Não quero apenas sobreviver<br>
+Há um novo mundo pra construir<br>
+Se cada queda me faz aprender<br>
+Nenhuma sombra vai me impedir
+
+Mesmo contra a tempestade<br>
+Carregamos a verdade<br>
+Enquanto houver alguém de pé<br>
+Seguiremos com a nossa fé
+
+A força pra mudar!<br>
+Ninguém pode arrancar!<br>
+O amanhã está em nossas mãos<br>
+A liberdade em nossos corações<br>
+A força pra vencer!<br>
+A coragem de viver!<br>
+Não importa o que virá<br>
+Nossa história vai mudar!
+
+</details>
 
 ---
 

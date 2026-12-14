@@ -1,5 +1,16 @@
 # BRH — Estúdio e produção interna
 
+## BRH-001 — V03 / Luna (14/12/2026)
+
+Objetivo: explorar o máximo da qualidade musical do ACE Music local, preservando a referência V02 e testando Luna como segunda voz.
+
+- Motor: ACE Music V1 Flash, serviço residente, PyTorch CUDA / vLLM, seed 123, 180 s solicitados, mesma letra V01. Nova geração, não edição da faixa V02.
+- Prompt: Energetic melodic alternative rock, distorted electric guitars, driving bass, live drums, male Brazilian Portuguese lead vocals, distinct female Brazilian Portuguese backing vocals harmonizing above the male lead in pre-choruses and choruses, male lead alone in verses, powerful mixed male and female harmonies in final chorus, live concert energy, clear punchy mix, 160 BPM.
+- Sessão: `01d95f2ac28941b995b4f3286530d79c`. Plano: 162 BPM, Mi maior, 4/4, voz masculina principal, coros coletivos e voz feminina mais suave na ponte. O plano não garante fidelidade do áudio às instruções.
+- Resultado: WAV PCM 24 bits, estéreo, 48 kHz, 179,72 s, 51.759.404 bytes; decodificação integral FFmpeg concluída sem erro. Tempo observado do processo: 131,245 s com serviço já carregado.
+- Master: `L:/BrazilHeroes/Musicas/BRH-001-ACE-v03-Luna-seed123.wav`. Audição: [MP3 V03](../audio/BRH-001-ACE-v03.mp3). Player de audição privado na issue #1.
+- Sem EQ ou masterização adicional no WAV. Comparar com V02: emoção, clareza da voz, harmonia feminina reconhecível, letra e energia de palco. Avaliação auditiva e aprovação pendentes. Não substituir a versão de referência.
+
 Documentação de trabalho preservada da apresentação anterior. A página principal é dedicada à discografia e aos integrantes.
 
 Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diretamente em uma RTX 5060 Ti. A primeira amostra instrumental foi aprovada pelo fundador: **"IMPRESSIONANTE → REPETACULAR"**.
