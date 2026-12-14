@@ -1,0 +1,44 @@
+{
+  "version": "V01",
+  "approved": "2026-12-14",
+  "status": "approved-awaiting-import",
+  "source": "Primeira prancha coletiva aprovada; recortes sem regeneração.",
+  "files": [
+    {
+      "path": "assets/personagens/banda-prancha-v01.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "13fdcfdd202068ac2e6a86646069c2d10fbd71d17ad76a226db45320afcefcea"
+    },
+    {
+      "path": "assets/personagens/caio/prancha-v01.png",
+      "width": 511,
+      "height": 479,
+      "sha256": "ad2772d4174ea6775fa18facfbe0f7914227827017b382816758b360ab7fb9b4"
+    },
+    {
+      "path": "assets/personagens/dante/prancha-v01.png",
+      "width": 511,
+      "height": 479,
+      "sha256": "ca2e0316f873f277319136b394f49b58b129b078e5d76808d63740411b56ab4e"
+    },
+    {
+      "path": "assets/personagens/icaro/prancha-v01.png",
+      "width": 512,
+      "height": 479,
+      "sha256": "4df115126722d8012003aade3ed825d43822e5bc12747ed756bd7a8fae640e1b"
+    },
+    {
+      "path": "assets/personagens/theo/prancha-v01.png",
+      "width": 767,
+      "height": 543,
+      "sha256": "5713e4d427847610d65a1a078167eb70a81cf81a4e9b1580ab0f65ded490ee93"
+    },
+    {
+      "path": "assets/personagens/luna/prancha-v01.png",
+      "width": 768,
+      "height": 543,
+      "sha256": "451fc92fa4daca2073ca3e745eeac3479f92f75ab0e3794886cf6200395b2d5f"
+    }
+  ]
+}

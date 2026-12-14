@@ -24,6 +24,39 @@ Os cinco retratos existentes são a referência inicial. As características aba
 | Theo | Cabelo escuro cacheado, camiseta escura, baquetas e bateria | Aprovada na prancha coletiva; arquivo pendente |
 | Luna | Cabelo longo ondulado escuro, camiseta verde com bandeira brasileira, argolas, tatuagem no braço e guitarra | Aprovada na prancha coletiva; arquivo pendente |
 
+## Fichas de continuidade — V01
+
+A primeira prancha aprovada é a autoridade visual. Os avatares originais permanecem no repositório. As fichas abaixo descrevem a referência de trabalho; não acrescentam biografias nem modificam os personagens.
+
+### BRH-C01 · Caio
+- Vocal principal e guitarra base. Cabelo preto despenteado, olhar expressivo e jaqueta escura com capuz sobre camiseta clara com motivo verde e amarelo.
+- Calça escura folgada e tênis escuro de cano alto. Guitarra de corpo escuro, escudo claro e braço claro.
+- Referência individual: `assets/personagens/caio/prancha-v01.png`.
+
+### BRH-C02 · Dante
+- Guitarra solo. Cabelo castanho escuro ondulado, jaqueta jeans escura, camiseta preta, colar e corrente na calça.
+- Calça preta e botas escuras. Guitarra elétrica de acabamento sunburst avermelhado.
+- Referência individual: `assets/personagens/dante/prancha-v01.png`.
+
+### BRH-C03 · Ícaro
+- Baixo. Pele negra, cabelo curto crespo, jaqueta verde escura com detalhes amarelos e camiseta com motivo brasileiro.
+- Calça escura folgada, tênis com detalhes verdes e amarelos. Baixo de corpo escuro e escudo claro.
+- Referência individual: `assets/personagens/icaro/prancha-v01.png`.
+
+### BRH-C04 · Theo
+- Bateria. Cabelo escuro cacheado, sorriso expressivo, camiseta escura com motivo brasileiro na vista frontal, calça cargo e tênis de cano alto.
+- Baquetas, bateria e pratos; manter os traços do rosto quando sentado ou em movimento.
+- Referência individual: `assets/personagens/theo/prancha-v01.png`.
+
+### BRH-C05 · Luna
+- Vocal e guitarra de apoio. Cabelo longo ondulado escuro, argolas douradas, camiseta verde com bandeira brasileira, tatuagem no braço e acessórios escuros.
+- Calça jeans escura rasgada, corrente e botas pretas. Guitarra escura.
+- Referência individual: `assets/personagens/luna/prancha-v01.png`.
+
+## Acervo e integridade
+
+O pacote `BRH-primeira-prancha-aprovada.zip` contém o PNG original e cinco recortes individuais, sem nova geração. Os caminhos, dimensões e hashes estão em [manifest.json](../assets/personagens/manifest.json). O pacote foi preparado no ambiente da conversa; a importação binária para o GitHub permanece pendente. Os recortes mantêm a resolução nativa da prancha e não devem ser tratados como imagens independentes de alta resolução.
+
 ## Padrão para geração de cenas
 
 - Uma prancha por personagem: corpo inteiro frontal, perfil e costas, rosto em close e três quartos, expressões neutra e cantando ou sorrindo, pose com instrumento.

@@ -39,7 +39,8 @@
 - [x] ACE Music V1 Flash operacional; V02 com recepção positiva. Consultar `docs/estudio.md` para métricas, demais modelos e pendências técnicas; não repetir benchmarks já registrados.
 - [x] Guia de continuidade visual em `videoclipes/README.md`.
 - [x] A primeira prancha coletiva gerada em 14/12/2026 (três painéis na primeira linha: Caio, Dante, Ícaro; dois na segunda: Theo, Luna) foi aprovada pelo fundador: “a 1 gerada ja ta perfeita”. Ela é a referência visual canônica V01. Não regenerar nem substituir sem autorização. As outras propostas não foram aprovadas.
-- [ ] Incorporar o PNG original aprovado e seus cinco recortes em `assets/personagens/`; os arquivos ainda não foram transferidos ao Git. Conferir SHA-256 do original no guia visual.
+- [x] Fichas de continuidade dos cinco integrantes documentadas e pacote V01 preparado (PNG original + cinco recortes). Manifesto de integridade em `assets/personagens/manifest.json`.
+- [ ] Importar os seis PNGs do pacote `BRH-primeira-prancha-aprovada.zip` para os caminhos do manifesto; verificar os hashes, atualizar o status do manifesto e exibir as referências no README. Não regenerar a prancha aprovada. A transferência binária do ambiente da conversa para o PC/GitHub ainda está pendente.
 - [ ] Aprovar versão final da música, repertório, identidade vocal, videoclipe.
 - [ ] Publicar apenas material aprovado; distribuição ainda não iniciada.
 
