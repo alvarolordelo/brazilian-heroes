@@ -71,15 +71,22 @@ Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diret
 
 ## 03 / A banda
 
-| Integrante | Instrumento | Identidade |
-| :--- | :--- | :--- |
-| **01 — Caio** | Vocal e guitarra base | Energia, urgência e expressão |
-| **02 — Dante** | Guitarra solo | Melodia e riffs marcantes |
-| **03 — Ícaro** | Baixo | Groove e pulsação melódica |
-| **04 — Theo** | Bateria | Impacto, velocidade e dinâmica |
-| **05 — Luna** | Vocal feminino e guitarra de apoio | Contrastes vocais, harmonias e duetos |
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="assets/avatares/caio.jpg" width="210" alt="Caio"/><br/><strong>CAIO</strong><br/><sub>Vocal · guitarra base</sub></td>
+      <td align="center"><img src="assets/avatares/dante.jpg" width="210" alt="Dante"/><br/><strong>DANTE</strong><br/><sub>Guitarra solo</sub></td>
+      <td align="center"><img src="assets/avatares/icaro.jpg" width="210" alt="Ícaro"/><br/><strong>ÍCARO</strong><br/><sub>Baixo</sub></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="assets/avatares/theo.jpg" width="210" alt="Theo"/><br/><strong>THEO</strong><br/><sub>Bateria</sub></td>
+      <td align="center"><img src="assets/avatares/luna.jpg" width="210" alt="Luna"/><br/><strong>LUNA</strong><br/><sub>Vocal · guitarra de apoio</sub></td>
+      <td align="center"><strong>BRH</strong><br/><sub>Cinco integrantes.<br/>Uma identidade.<br/>Hype Maximum.</sub></td>
+    </tr>
+  </table>
+</div>
 
-Cinco personagens fictícios. Conceitos de avatares em anime seinen, com paleta verde, amarelo, preto e creme e referências à bandeira brasileira nas roupas. Os nomes e a função da quinta integrante são propostas para aprovação; a identidade vocal definitiva ainda está em desenvolvimento. A transferência dos arquivos originais de arte para o repositório permanece pendente.
+Cinco personagens fictícios, com estética anime rock, paleta verde, amarelo, preto e creme e referências à bandeira brasileira nas roupas. Os nomes e a função da quinta integrante são propostas para aprovação. As identidades vocais ainda estão em desenvolvimento.
 
 ## 04 / Estúdio local · tecnologia e benchmarks
 
@@ -123,7 +130,8 @@ Sem tratamento pós-produção nesta série: a prioridade é avaliar a qualidade
 - [x] Gerar a primeira demo completa em português (vocais solicitados)
 - [ ] Avaliar letra, pronúncia, melodia e mixagem da demo
 - [ ] Homologar a qualidade instrumental a 60, 120 e 180 segundos e repetir o teste com vocal
-- [ ] Incorporar avatares e definir nomes dos integrantes
+- [x] Incorporar os cinco avatares
+- [ ] Aprovar nomes e funções dos integrantes
 - [ ] Homologar geração musical do MiniMax e comparar desempenho
 - [ ] Instalar SheetSage2 e testar referência de áudio autorizada
 - [ ] Consolidar identidade vocal e instrumental da BRH
