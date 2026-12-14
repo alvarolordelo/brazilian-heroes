@@ -51,5 +51,8 @@
 
 - Avaliação auditiva V04: fundador aprovou qualidade estéreo de whole.wav, instrumental com bateria no final, porém sem voz audível; rejeitou studio42.wav por abafamento desde o início. Ambos têm tokens musicais idênticos, com renderização diferente. Priorizar whole-song sem presumir causalidade exclusiva da largura estéreo. Não homologar como single. Teste de largura estéreo isolada pronto em `L:/BrazilHeroes/Benchmarks/V04-Stereo-AB/`; comparar 01/02 e 03/04. Documentação em `docs/estudio.md`. Meta: manter clareza de whole com Caio e Luna cantando.
 
+- [x] V05: teste de loudness dos renders vocais (+3 dB com proteção de picos; studio42 também +1 dB linear sem limitador), arquivos em `L:/BrazilHeroes/Benchmarks/V05-Loudness/`, medidas e script `tools/loudness_probe.py` documentados em `docs/estudio.md`. V03 tem introdução mais baixa, mas studio42 e whole têm volume inicial semelhante. A hipótese de queda de volume na entrada da voz não foi confirmada. Aguardar audição antes de aprovar.
+
 ## Ambiente de trabalho
+
 PC Windows, checkout `L:/BrazilHeroes/repo`, produções em `L:/BrazilHeroes/`, modelos em `L:/ia/`. RTX 5060 Ti 16 GB. Usar os caminhos existentes; não reinstalar ou duplicar modelos sem necessidade. O ambiente local pode mudar: verificar antes de executar comandos.

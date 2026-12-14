@@ -1,5 +1,21 @@
 # BRH — Estúdio e produção interna
 
+## V05 — hipótese de volume percebido nos áudios vocais (14/12/2026)
+
+Solicitação do fundador: elevar moderadamente o loudness dos renders com pedido de voz para verificar se a percepção de abafamento vem de uma redução de volume. Testes locais em `L:/BrazilHeroes/Benchmarks/V05-Loudness/`, reproduzíveis com [tools/loudness_probe.py](../tools/loudness_probe.py). Cinco arquivos completos com ganho nominal de +3 dB, PCM 48 kHz/24 bits estéreo, sem EQ nem modificação intencional de largura estéreo. Proteção de picos por limitador com oversampling 4x, teto -1,2 dB, sem makeup automático; medição EBU R128 após exportação. Além disso, studio42-linear-plus1.wav usa somente ganho linear +1 dB, sem limitador.
+
+| Fonte | LUFS-I original | LUFS-I +3 dB | dBTP resultante | LUFS 0–15 s original | LUFS 15–30 s original |
+|---|---:|---:|---:|---:|---:|
+| V02 | -16,0 | -13,1 | -1,2 | -20,5 | -16,7 |
+| V03 Luna | -16,0 | -13,0 | -1,2 | -20,9 | -17,8 |
+| studio42 | -16,0 | -13,0 | -1,2 | -16,6 | -16,8 |
+| studio123 | -16,0 | -13,0 | -1,2 | -16,7 | -16,4 |
+| steps32 | -16,0 | -13,0 | -1,2 | -16,6 | -16,8 |
+
+Referência .wav: -16,0 LUFS em 15 s. Whole aprovado instrumental: -16,4 LUFS nos primeiros 15 s e -16,7 nos 15 s seguintes. V02/V03 têm introduções mais baixas que a referência, mas studio42, rejeitado por abafamento, está próximo de whole nesse intervalo. Não há evidência de que o volume necessariamente diminua na entrada da voz: os intervalos medidos não foram anotados como vocais/instrumentais. Loudness igual não garante a mesma percepção de clareza.
+
+Teste linear studio42: -15,0 LUFS, -1,5 dBTP. Comparar original, linear +1 e loud +3; comparar V03 original e V03-Luna-loud-plus3.wav. Os testes +3 incluem limitação de picos, portanto não isolam perfeitamente o ganho. Avaliação auditiva pendente; não elevar o volume de reprodução dos fones indiscriminadamente. Manifesto JSON local contém os filtros e resultados. Nenhum master foi modificado e nada publicado.
+
 ## Laboratório de qualidade — referência limpa e geração V04
 
 ### Estéreo e avaliação auditiva de whole.wav (14/12/2026)
