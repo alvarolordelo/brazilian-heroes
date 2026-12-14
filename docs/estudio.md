@@ -1,5 +1,24 @@
 # BRH — Estúdio e produção interna
 
+## BRH-001 V03 — investigação do abafamento
+
+O fundador solicitou testar 44,1 kHz / 16 bits para melhorar a clareza da versão com Luna. O CLI instalado não oferece parâmetros de taxa de amostragem ou profundidade de bits. A inspeção de `source/acemusic/audio_output.py`, `timeline.py` e do decodificador confirmou saída nativa fixa de 48 kHz; o WAV de audição passa por normalização para -16 LUFS e soft clipping antes da quantização em 24 bits. Portanto, converter o WAV para 44,1 kHz / 16 bits é um teste de exportação, não uma nova geração nem redução do custo de inferência.
+
+PCM bruto da sessão V03: `L:/ia/ACE-Music-V1-Flash/data/acemusic/outputs/versions/01d95f2ac28941b995b4f3286530d79c/audio.f32`, float32 estéreo 48 kHz, 69.012.480 bytes. Medido com FFmpeg ebur128: -13,6 LUFS, pico verdadeiro +2,3 dBTP (float, não implica clipping prévio). WAV original: -16,0 LUFS, -0,5 dBTP. Conversão simples para 44,1 kHz / 16 bits com SoX resampler e dither triangular: mesmos valores na precisão do relatório.
+
+### Audição comparativa com volume igualado
+
+Pasta local: `L:/BrazilHeroes/Benchmarks/V03-Luna-AB/`. Mesma interpretação, mesma duração (179,72 s), quatro arquivos WAV; nenhum áudio original foi substituído. Medidas EBU R128 com FFmpeg:
+
+| Arquivo | Processamento | LUFS-I | dBTP |
+|---|---|---:|---:|
+| A-48k-24bit.wav | WAV exportado pelo ACE, ganho -2 dB | -18,0 | -2,5 |
+| B-44k1-16bit.wav | A convertido para 44.100 Hz / 16 bits, SoX, dither triangular | -18,0 | -2,5 |
+| C-raw-sem-limitador.wav | PCM bruto, ganho linear -4,4 dB; sem soft clipping do exportador | -18,0 | -2,1 |
+| D-raw-EQ-claridade.wav | PCM bruto, EQ 350 Hz -2,5 dB (Q 0,8), 3 kHz +2 dB (Q 0,85), shelf 7,5 kHz +1,5 dB e ganho -4,7 dB | -18,0 | -2,3 |
+
+Ouvir A/B para testar a hipótese de formato; A/C para investigar o processamento de exportação (inclui a filtragem do soft clipping); C/D para avaliar o EQ. A/B muda taxa e profundidade em conjunto; separar as duas variáveis se houver diferença perceptível. A igualdade de LUFS e picos não prova igualdade perceptiva. Não afirmar que o abafamento foi resolvido sem audição. Próximos testes, se necessário: geração com arranjo menos denso, harmonias femininas claras, ou renderização whole-song comparada à segmentada mantendo parâmetros. Não alterar a instalação do modelo nem o master original para forçar 44,1 kHz.
+
 ## BRH-001 — V03 / Luna (14/12/2026)
 
 Objetivo: explorar o máximo da qualidade musical do ACE Music local, preservando a referência V02 e testando Luna como segunda voz.
