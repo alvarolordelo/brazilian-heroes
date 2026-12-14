@@ -18,7 +18,9 @@ Brazilian Heroes é um projeto de banda virtual brasileira que une a energia do 
 
 Referência de energia: **Asian Kung-Fu Generation**, especialmente *Haruka Kanata*. Guitarras entrelaçadas, baixo presente, bateria orgânica, versos urgentes e refrões que dão vontade de cantar junto. A meta é desenvolver uma identidade própria, não copiar gravações existentes.
 
-## 02 / A Força pra Mudar
+## 02 / Singles
+
+### BRH-001 — A Força pra Mudar
 
 <img src="assets/brh-single-001.svg" alt="Single 001 — A Força pra Mudar, demo V01" width="100%" />
 
@@ -28,8 +30,12 @@ Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diret
 
 | Ouça | Duração | Status |
 | :--- | :---: | :--- |
-| [Primeiro teste instrumental (MP3)](audio/ace-smoke.mp3) | 0:15 | Aprovado em audição |
-| [A Força pra Mudar — Demo V01 (MP3)](audio/BRH-001-ACE-v01.mp3) | 2:59 | Gerado, aguardando avaliação artística |
+| ▶ [A Força pra Mudar — Demo V01](https://github.com/alvarolordelo/brazilian-heroes/raw/refs/heads/main/audio/BRH-001-ACE-v01.mp3) · [Arquivo](audio/BRH-001-ACE-v01.mp3) | 2:59 | Demo; aguardando refinamento |
+| ▶ [A Força pra Mudar — Demo V02](https://github.com/alvarolordelo/brazilian-heroes/raw/refs/heads/main/audio/BRH-001-ACE-v02.mp3) · [Arquivo](audio/BRH-001-ACE-v02.mp3) | 2:59 | Recepção muito positiva; sensação de show ao vivo |
+
+> **Audição V02:** o fundador destacou a sensação de uma apresentação ao vivo e a emoção da interpretação. Essa energia de palco passa a ser uma referência artística da BRH. A versão ainda é uma demo, não uma gravação de show real nem um master definitivo.
+
+Os botões ▶ abrem os MP3 diretamente pelo GitHub (pode haver download em vez de reprodução, conforme o navegador). O [player HTML](index.html) está preparado para execução local e futura publicação em GitHub Pages; ainda não há site publicado. As demos são privadas e não constituem lançamentos oficiais.
 
 <img src="assets/brh-001-waveform.png" alt="Forma de onda real da demo V01" width="100%" />
 
@@ -69,7 +75,22 @@ Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diret
 
 *Solo de guitarra · Refrão final · Outro.* A versão integral utilizada na geração está em [letras/BRH-001-v01.txt](letras/BRH-001-v01.txt). A fidelidade dos vocais à letra ainda precisa de avaliação em audição.
 
-## 03 / A banda
+## 03 / Álbuns
+
+<img src="assets/brh-album-001.svg" alt="Brazilian Heroes — Força e Coragem 2027, álbum de estreia" width="100%" />
+
+### BRH-A001 — Força e Coragem 2027
+
+**Álbum de estreia · 2027 · Em produção**
+
+| Faixa | Música | Situação |
+| :---: | :--- | :--- |
+| — | **A Força pra Mudar** · [▶ Ouvir demo V02](https://github.com/alvarolordelo/brazilian-heroes/raw/refs/heads/main/audio/BRH-001-ACE-v02.mp3) | Candidata ao álbum; single em desenvolvimento |
+| — | Demais faixas | A definir |
+
+A ordem definitiva, a quantidade de faixas, a capa final e a data exata de lançamento serão definidas durante a produção. A arte acima é uma proposta visual provisória. Não há lançamento público confirmado.
+
+## 04 / A banda
 
 <div align="center">
   <table>
@@ -88,7 +109,7 @@ Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diret
 
 Cinco personagens fictícios, com estética anime rock, paleta verde, amarelo, preto e creme e referências à bandeira brasileira nas roupas. Os nomes e a função da quinta integrante são propostas para aprovação. As identidades vocais ainda estão em desenvolvimento.
 
-## 04 / Estúdio local · tecnologia e benchmarks
+## 05 / Estúdio local · tecnologia e benchmarks
 
 | Modelo | Situação | Resultado |
 | :--- | :--- | :--- |
@@ -113,12 +134,12 @@ O primeiro Smoke instrumental de 15 segundos é nosso padrão auditivo. A demo c
 
 | Teste | Situação |
 | :--- | :--- |
-| Smoke 15 s, seed 42 | Referência; réplica com SHA-256 idêntico |
+| [Smoke 15 s, seed 42](audio/ace-smoke.mp3) | Referência; réplica com SHA-256 idêntico |
 | [Smoke 30 s, seed 123](audio/SMOKE-seed123-30s.mp3) | Melhora auditiva confirmada |
 | [Smoke 60 s](audio/SMOKE-seed123-60s.mp3) | Gerado; avaliação auditiva pendente |
 | [Smoke 120 s](audio/SMOKE-seed123-120s.mp3) | Gerado; avaliação auditiva pendente |
 | [Smoke 180 s](audio/SMOKE-seed123-180s.mp3) | Gerado; avaliação auditiva pendente |
-| [BRH-001 V02, 180 s, seed 123](audio/BRH-001-ACE-v02.mp3) | Gerado com vocal solicitado; avaliação auditiva pendente |
+| [BRH-001 V02, 180 s, seed 123](audio/BRH-001-ACE-v02.mp3) | Audição positiva: atmosfera de show ao vivo; master pendente |
 
 | Duração efetiva | Energia 2–4 kHz | Correlação estéreo |
 | :--- | ---: | ---: |
@@ -132,7 +153,17 @@ Os quatro novos WAVs foram lidos integralmente para análise espectral. A tonali
 
 Sem tratamento pós-produção nesta série: a prioridade é avaliar a qualidade nativa da geração.
 
-## 05 / Roadmap — da ideia ao palco
+## 06 / Onde ouvir · distribuição
+
+| Canal | Destino | Status BRH |
+| :--- | :--- | :--- |
+| **Sua Música** | [Portal](https://suamusica.com.br/) · [Ajuda para artistas](https://insights.suamusica.com.br/sobre/central-de-ajuda/web/publicar-musicas-banda) | Perfil e publicação a preparar |
+| **Spotify** | [Spotify for Artists](https://artists.spotify.com/get-started) · [Distribuidores](https://artists.spotify.com/pt/providers) | Distribuidor a escolher; perfil ainda não publicado |
+| **Player BRH** | [Código da página one-page](index.html) | Funcional localmente; publicação pendente |
+
+**Estratégia de estreia:** concluir e aprovar o primeiro single, preparar master WAV, capa quadrada, créditos e metadados, confirmar direitos e termos dos modelos e das plataformas para conteúdo com IA, cadastrar a banda no Sua Música e selecionar uma distribuidora compatível para o Spotify. Informar o uso de IA quando exigido ou suportado. Publicar apenas obras e gravações autorizadas; manter benchmarks e demos no acervo privado. Os links para os perfis oficiais serão acrescentados quando estiverem ativos.
+
+## 07 / Roadmap — da ideia ao palco
 
 - [x] Definir nome, gênero e primeiro single
 - [x] Criar GitHub privado da banda
@@ -149,6 +180,11 @@ Sem tratamento pós-produção nesta série: a prioridade é avaliar a qualidade
 - [ ] Consolidar identidade vocal e instrumental da BRH
 - [ ] Finalizar single, capa e videoclipe
 - [ ] Verificar direitos de adaptação e condições de distribuição dos modelos antes do lançamento
+- [x] Definir nome do álbum de estreia: Força e Coragem 2027
+- [ ] Aprovar repertório e ordem das faixas do álbum
+- [ ] Criar perfil artístico no Sua Música e publicar o single aprovado
+- [ ] Selecionar distribuidora e lançar no Spotify
+- [ ] Publicar a página oficial com player apenas para faixas liberadas
 
 ---
 

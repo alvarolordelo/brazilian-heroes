@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Força e Coragem 2027">
+  <defs><linearGradient id="a"><stop stop-color="#121a17"/><stop offset="1" stop-color="#143c29"/></linearGradient><pattern id="p" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d9b63e" opacity=".2"/></pattern></defs>
+  <rect width="1200" height="320" fill="url(#a)"/><path d="M0 0H295L0 295ZM1200 0H1130L850 320H1200Z" fill="#197348"/><path d="M0 280L280 0H315L0 320ZM1040 320L1200 145V181L1070 320Z" fill="#e3b943"/><rect width="1200" height="320" fill="url(#p)"/>
+  <g text-anchor="middle" font-family="Arial,Helvetica,sans-serif"><text x="600" y="51" fill="#e3b943" font-size="19" font-weight="bold" letter-spacing="5">BRAZILIAN HEROES  /  BRH-A001</text><text x="600" y="150" fill="#f2ead7" font-size="77" font-weight="900" font-style="italic">FORÇA E CORAGEM</text><text x="600" y="225" fill="#e3b943" font-size="65" font-weight="900" letter-spacing="13">2027</text><text x="600" y="281" fill="#c4d9c8" font-size="17" letter-spacing="5">ÁLBUM DE ESTREIA  •  EM PRODUÇÃO</text></g>
+  <rect x="12" y="12" width="1176" height="296" fill="none" stroke="#eee9d6" stroke-opacity=".25"/>
+</svg>
