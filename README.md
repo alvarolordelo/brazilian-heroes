@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/brh-banner.svg" alt="BRH — Brazil Heroes. Hype Maximum." width="100%" />
+<img src="assets/brh-banner.svg" alt="BRH — Brazilian Heroes. Hype Maximum." width="100%" />
 
 ![Status](https://img.shields.io/badge/STATUS-EM%20PRODUÇÃO-188447?style=for-the-badge) ![Genre](https://img.shields.io/badge/SOM-J--ROCK%20%2F%20ALT%20ROCK-DBAD32?style=for-the-badge) ![Language](https://img.shields.io/badge/VOCAL-PT--BR-23436D?style=for-the-badge) ![AI](https://img.shields.io/badge/PRODUÇÃO-IA%20LOCAL-242424?style=for-the-badge)
 
-**Quatro integrantes virtuais. Uma identidade brasileira. Guitarras no máximo.**
+**Cinco integrantes virtuais. Uma identidade brasileira. Guitarras no máximo.**
 
 *A força para transformar o amanhã começa hoje.*
 
@@ -14,7 +14,7 @@
 
 ## 01 / O nascimento da BRH
 
-Brazil Heroes é um projeto de banda virtual brasileira que une a energia do rock alternativo japonês à expressão em português brasileiro. Direção artística humana, composição, interpretação e experimentação com IA local.
+Brazilian Heroes é um projeto de banda virtual brasileira que une a energia do rock alternativo japonês à expressão em português brasileiro. Direção artística humana, composição, interpretação e experimentação com IA local.
 
 Referência de energia: **Asian Kung-Fu Generation**, especialmente *Haruka Kanata*. Guitarras entrelaçadas, baixo presente, bateria orgânica, versos urgentes e refrões que dão vontade de cantar junto. A meta é desenvolver uma identidade própria, não copiar gravações existentes.
 
@@ -73,12 +73,13 @@ Nossa primeira composição completa nasceu no ACE Music V1 Flash, rodando diret
 
 | Integrante | Instrumento | Identidade |
 | :--- | :--- | :--- |
-| **01 — FRONTMAN** | Vocal e guitarra base | Energia, urgência e expressão |
-| **02 — LEAD** | Guitarra solo | Melodia e riffs marcantes |
-| **03 — BASS** | Baixo | Groove e pulsação melódica |
-| **04 — DRUMS** | Bateria | Impacto, velocidade e dinâmica |
+| **01 — Caio** | Vocal e guitarra base | Energia, urgência e expressão |
+| **02 — Dante** | Guitarra solo | Melodia e riffs marcantes |
+| **03 — Ícaro** | Baixo | Groove e pulsação melódica |
+| **04 — Theo** | Bateria | Impacto, velocidade e dinâmica |
+| **05 — Luna** | Vocal feminino e guitarra de apoio | Contrastes vocais, harmonias e duetos |
 
-Quatro personagens fictícios. Conceitos de avatares em anime seinen já gerados, com paleta verde, amarelo, preto e creme. Nomes, arte definitiva e identidades vocais ainda serão definidos. Os arquivos de imagem dos personagens ainda precisam ser incorporados ao repositório.
+Cinco personagens fictícios. Conceitos de avatares em anime seinen, com paleta verde, amarelo, preto e creme e referências à bandeira brasileira nas roupas. Os nomes e a função da quinta integrante são propostas para aprovação; a identidade vocal definitiva ainda está em desenvolvimento. A transferência dos arquivos originais de arte para o repositório permanece pendente.
 
 ## 04 / Estúdio local · tecnologia e benchmarks
 
@@ -99,15 +100,29 @@ Quatro personagens fictícios. Conceitos de avatares em anime seinen já gerados
 
 **Hardware:** RTX 5060 Ti 16 GB · 32 GB RAM · Windows. Instalações em `L:/ia/`, produções em `L:/BrazilHeroes/`. O NVMe H: é reservado para modelos que se beneficiam dele; cópias antigas ainda aguardam remoção após homologação.
 
+### Laboratório de qualidade BRH
+
+O primeiro Smoke instrumental de 15 segundos é nosso padrão auditivo. A demo completa foi considerada abafada; retirar os vocais não resolveu sozinho. O novo instrumental de 30 segundos com seed 123 apresentou melhora auditiva significativa, mostrando que a duração, por si só, não determina a qualidade.
+
+| Teste | Situação |
+| :--- | :--- |
+| Smoke 15 s, seed 42 | Referência; réplica com SHA-256 idêntico |
+| Smoke 30 s, seed 123 | Melhora auditiva confirmada |
+| Smoke 60 / 120 / 180 s, seed 123 | Série de homologação iniciada |
+| BRH-001 V02, 180 s, seed 123 | Teste vocal planejado na mesma série |
+
+Sem tratamento pós-produção nesta série: a prioridade é avaliar a qualidade nativa da geração.
+
 ## 05 / Roadmap — da ideia ao palco
 
 - [x] Definir nome, gênero e primeiro single
 - [x] Criar GitHub privado da banda
-- [x] Gerar conceitos visuais dos quatro integrantes
+- [x] Gerar conceitos visuais dos cinco integrantes
 - [x] Instalar os dois modelos e copiar para L:
 - [x] Validar primeiro som instrumental no ACE
 - [x] Gerar a primeira demo completa em português (vocais solicitados)
 - [ ] Avaliar letra, pronúncia, melodia e mixagem da demo
+- [ ] Homologar a qualidade instrumental a 60, 120 e 180 segundos e repetir o teste com vocal
 - [ ] Incorporar avatares e definir nomes dos integrantes
 - [ ] Homologar geração musical do MiniMax e comparar desempenho
 - [ ] Instalar SheetSage2 e testar referência de áudio autorizada
@@ -119,7 +134,7 @@ Quatro personagens fictícios. Conceitos de avatares em anime seinen já gerados
 
 <div align="center">
 
-**BRAZIL HEROES — BRH**
+**BRAZILIAN HEROES — BRH**
 
 **HYPE MAXIMUM. VOLUME MAXIMUM.**
 
