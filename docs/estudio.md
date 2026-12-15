@@ -203,6 +203,14 @@ Sem tratamento pós-produção nesta série: a prioridade é avaliar a qualidade
 
 Referência de energia: **Asian Kung-Fu Generation**, especialmente *Haruka Kanata*. Guitarras entrelaçadas, baixo presente, bateria orgânica, versos urgentes e refrões que dão vontade de cantar junto. A meta é desenvolver uma identidade própria, não copiar gravações existentes.
 
+### Método de composição — melodia antes da letra
+
+Direção aprovada pelo fundador em 14/12/2026, inspirada na técnica de adaptação ao português associada à Calcinha Preta: criar primeiro uma base instrumental e uma melodia vocal **originais**, depois encaixar o texto em português. Preservar a prosódia musical: acentos tônicos, número de sílabas cantadas, duração de vogais, respirações e rimas devem servir às frases melódicas. Usar vocalizações provisórias quando necessário. Validar a melodia e a interpretação antes da letra definitiva; confirmar que uma eventual regeneração preserva a melodia, sem presumir que a mesma seed assegure isso. Não reproduzir riffs, melodias, letras ou gravações de terceiros.
+
+### BRH-002 — direção inicial
+
+Na avaliação auditiva do fundador, BRH-001 ficou mais próxima da energia melódica de *Rewrite* do que da introdução de baixo de *Haruka Kanata*. Trata-se de uma percepção do fundador, não de uma comparação acústica medida. Para a segunda faixa, priorizar Ícaro: introdução com riff de baixo original, isolado, forte e definido; bateria e guitarras entram posteriormente. Primeiro teste instrumental local de cerca de 30 s; somente após sua aprovação desenvolver a melodia vocal e encaixar a letra. Não publicar amostras ou composição inédita sem autorização. Os parâmetros de geração e os candidatos ficam no ambiente local.
+
 A ordem definitiva, a quantidade de faixas, a capa final e a data exata de lançamento serão definidas durante a produção. A arte acima é uma proposta visual provisória. Não há lançamento público confirmado.
 
 Cinco personagens fictícios, com estética anime rock, paleta verde, amarelo, preto e creme e referências à bandeira brasileira nas roupas. Os nomes e a função da quinta integrante são propostas para aprovação. As identidades vocais ainda estão em desenvolvimento.
